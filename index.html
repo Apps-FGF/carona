@@ -1,62 +1,69 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<title>Carona da semana</title>
+<title>Carona Brad - Sorocaba</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1726);--ink:light-dark(#14202e,#eaf0f7);--sub:light-dark(#52606f,#a5b4c6);--line:light-dark(#d5dce4,#2a3a4f);--soft:light-dark(#eef3f9,#142338);--azul:light-dark(#0b4ea2,#0b4590);--link:light-dark(#0b4ea2,#8dbdff);--ok:light-dark(#17693a,#7ddba0);--erro:light-dark(#b3231b,#ff9a92)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171213);--ink:light-dark(#261a1c,#f5edee);--sub:light-dark(#6b5a5d,#bfadb0);--line:light-dark(#e6dadc,#43343a);--soft:light-dark(#fbf1f2,#261c1e);--cor:light-dark(#cc092f,#a80726);--claro:#ffe3e8;--ok:light-dark(#17693a,#7ddba0);--erro:light-dark(#8a4200,#ffbd7a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
-header{background:var(--azul);color:#fff;padding:18px 16px 0}
+header{background:var(--cor);color:#fff;padding:10px 16px 0}
 header>div,main{max-width:760px;margin:auto}
-h1{font-size:32px;line-height:1.05;font-weight:800;margin:0}
-h2{font-size:23px;line-height:1.15;font-weight:800;margin:28px 0 10px}h3{font-size:18px;margin:0;font-weight:800}
-p{margin:6px 0 12px;max-width:65ch}small,.sub{font-size:14px;color:var(--sub)}
-.topo{display:flex;justify-content:space-between;gap:14px;align-items:end;flex-wrap:wrap}
-.topo p{margin:4px 0 0;color:#dce9fa;font-size:15px}
-.topo label{font-size:13px;color:#dce9fa;flex:0 1 250px}
-nav{display:flex;margin-top:16px;gap:4px}
-nav button{flex:1;background:none;border:0;color:#dce9fa;padding:8px 2px;border-radius:8px 8px 0 0;font-size:15px}
+h1{font-size:21px;line-height:1.05;font-weight:800;margin:0}
+h2{font-size:20px;line-height:1.2;font-weight:800;margin:16px 0 6px}h3{font-size:16px;margin:0;font-weight:800}
+p{margin:4px 0 8px;max-width:65ch}small,.sub{font-size:14px;color:var(--sub)}button.p small{color:inherit}
+.topo{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.topo p{margin:2px 0 0;color:var(--claro);font-size:14px}.topo select{min-height:38px;padding:4px 8px}
+.topo label{font-size:13px;color:var(--claro);flex:0 0 124px}
+nav{display:flex;margin-top:8px;gap:4px}
+nav button{flex:1;background:none;border:0;color:var(--claro);padding:8px 2px;border-radius:8px 8px 0 0;font-size:15px}
 nav button[aria-current=page]{background:var(--bg);color:var(--ink);font-weight:800}
-main{padding:4px 16px 70px}
+small{line-height:1.3}main{padding:1px 16px 32px}
 button,select,input{font:inherit;color:inherit;min-height:44px}
 button{cursor:pointer;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);padding:8px 14px;font-weight:600}
-button.p{background:var(--azul);border-color:var(--azul);color:#fff}
+button.p{background:var(--cor);border-color:var(--cor);color:#fff}
 button:disabled{opacity:.5;cursor:default}
 :focus-visible{outline:3px solid #f2a900;outline-offset:2px}
 select,input:not([type=checkbox]){width:100%;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 10px;font-size:16px}
-input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:#0b4ea2;flex:none}
-.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.linha{border-top:1px solid var(--line);padding:12px 0}
-.dia{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
-.dia button[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
-.quer{background:var(--soft);border-radius:10px;padding:14px;margin:14px 0}
-.conta{display:flex;align-items:center;gap:14px;margin:8px 0}.conta b{font-size:28px;min-width:1.2em;text-align:center}.conta button{width:48px;font-size:22px;padding:0}
-.barra{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:#cc092f;flex:none}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.acoes select{flex:1 1 130px;width:auto}
+.linha{border-top:1px solid var(--line);padding:6px 0}.linha p{margin:2px 0 6px}
+.cab{display:flex;align-items:center;gap:8px;min-height:40px}.cab h3{flex:0 0 84px;white-space:nowrap}.cab>span{flex:1;line-height:1.25}.cab small{font-weight:400}
+button.mini{min-height:40px;padding:4px 10px;font-size:14px;color:var(--sub);flex:none}button.mini[aria-expanded=true]{background:var(--soft)}
+.extra{background:var(--soft);border-radius:8px;padding:4px 10px;margin:2px 0 6px}
+.campo{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;border-top:1px solid var(--line)}.campo select{flex:0 0 170px}.campo p{margin:0;font-size:14px;color:var(--sub)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0 4px}.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.dia{display:grid;grid-template-columns:52px 1fr 1fr;gap:6px;align-items:center;padding:4px 0}.dia h3{line-height:1.15}.dia h3 small{display:block;font-weight:400}.dia button{padding:4px 6px}
+.dia button[aria-pressed=true]{background:var(--cor);border-color:var(--cor);color:#fff}
+.conta{display:flex;align-items:center;gap:8px;flex:none}.conta b{font-size:22px;min-width:1.1em;text-align:center}.conta button{width:44px;font-size:20px;padding:0}
+.barra{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:8px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .ok{color:var(--ok);font-weight:600}.erro{color:var(--erro);font-weight:600}
 .carros{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
 .carro{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .carro>div:first-child{padding:9px 12px;font-weight:800;color:#14202e}
-.c0>div:first-child{background:#ffe04a}.c1>div:first-child{background:#8fd05c}.c2>div:first-child{background:#ff8c7d}.c3>div:first-child{background:#8ec8f5}
+.c0>div:first-child{background:#ffe04a}.c1>div:first-child{background:#8fd05c}.c2>div:first-child{background:#ffb184}.c3>div:first-child{background:#8ec8f5}
 .carro ul{list-style:none;margin:0;padding:4px 12px 8px}.carro li{padding:6px 0;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.carro li+li{border-top:1px solid var(--line)}
 .carro li select{flex:1 0 100%}
 .aviso{background:light-dark(#fff1cc,#43340a);border-radius:8px;padding:10px 12px;margin:10px 0}
-ol.passos{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
-ol.passos li{border-top:6px solid var(--line);padding-top:6px;font-size:13px;line-height:1.2;color:var(--sub)}
-ol.passos li.f{border-color:var(--azul)}ol.passos li.a{border-color:#f2a900;color:var(--ink);font-weight:800}
-table{border-collapse:collapse;width:100%}td,th{padding:9px 4px;border-top:1px solid var(--line);text-align:left}th{font-size:14px;color:var(--sub);border:0}.n{text-align:right;font-variant-numeric:tabular-nums}
-.pag{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.pag b{white-space:nowrap}
+.passos{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:12px 0 4px}.passos i{height:6px;border-radius:3px;background:var(--line)}.passos .f{background:var(--cor)}.passos .a{background:#f2a900}
+table{border-collapse:collapse;width:100%}td,th{padding:5px 4px;border-top:1px solid var(--line);text-align:left}th{font-size:14px;color:var(--sub);border:0}.n{text-align:right;font-variant-numeric:tabular-nums}
+.pag{display:flex;justify-content:space-between;gap:10px;padding:4px 0;align-items:center;border-top:1px solid var(--line)}.pag>b{white-space:nowrap;flex:none}
 .check{display:flex;gap:10px;align-items:center;min-height:44px}
 textarea{width:100%;font:15px/1.45 Overpass,system-ui,sans-serif;color:inherit;background:var(--soft);border:0;border-radius:8px;padding:12px;resize:vertical}
-.teste{border:1.5px dashed var(--line);border-radius:10px;padding:12px 14px;margin-top:32px}
+.teste{border:1.5px dashed var(--line);border-radius:10px;padding:4px 12px;margin:10px 0}
 .eu{background:var(--soft)}
-[hidden]{display:none!important}.sair{min-height:32px;padding:2px 10px;margin-left:6px;background:none;border-color:#dce9fa;color:#fff;font-size:14px}
-.pessoa{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:8px 12px;align-items:end;font-size:14px}.so{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-@media(max-width:480px){ol.passos{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}.dia{grid-template-columns:minmax(0,1fr) auto}.dia h3{grid-column:1/-1}.dia button{width:100%}.dia{grid-template-columns:1fr 1fr}}
+[hidden]{display:none!important}.sair{min-height:32px;padding:2px 10px;margin-left:6px;background:none;border-color:var(--claro);color:#fff;font-size:14px}
+.pessoa{border:0;border-top:1px solid var(--line);margin:0;padding:4px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 54px 24px;gap:6px;align-items:center;font-size:14px}.pessoa input:not([type=checkbox]),.pessoa select{padding:4px 6px}.so{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.chips button{padding:4px 10px;min-height:40px}.chips button[aria-pressed=true]{text-decoration:line-through;color:var(--erro);border-color:var(--erro)}
+.sim{background:#f2a900;color:#261a1c;padding:6px 16px 8px;font-size:14px}.sim select{background:#fff;color:#261a1c;border-color:#fff;min-height:40px;padding:4px 8px}.sim>div{max-width:760px;margin:auto}.sim button{background:#fff;color:#261a1c;border-color:#fff;min-height:40px;padding:4px 10px;font-size:14px}.sim button[aria-pressed=true]{background:#261a1c;color:#fff;border-color:#261a1c}.sim .acoes{margin:8px 0 0;gap:6px}
+.print{max-width:560px;margin:auto;padding:10px 12px 20px;font-size:14px;line-height:1.3}.print h2{background:#cc092f;color:#fff;margin:0;padding:10px 12px;border-radius:8px 8px 0 0;font-size:18px}.print h2 small{color:#ffe3e8;display:block}
+.print section{border:1px solid var(--line);border-top:0;padding:7px 10px 8px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px}.print section>b small{display:block;font-weight:400}.l{display:grid;gap:5px}.l>div{border-radius:6px;padding:5px 8px;color:#14202e}.p0{background:#ffe04a}.p1{background:#a5dc78}.p2{background:#ffb184}.p3{background:#a3d2f7}
+details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--sub)}details>summary::after{content:'▾';margin-left:6px}details[open]>summary::after{content:'▴'}
 </style></head><body>
-<header><div><div class="topo"><div><h1>Carona da semana</h1><p id="sub"></p></div><label for="quem" hidden><span id="rotulo">Usar o app como</span><select id="quem" style="background:#fff;color:#14202e;border-color:#fff"></select></label></div>
+<div id="sim" class="sim" hidden></div>
+<header><div><div class="topo"><div><h1>Carona Brad - Sorocaba</h1><p id="sub"></p></div><label for="quem" hidden><select id="quem" aria-label="Ver e preencher por" style="background:#fff;color:#14202e;border-color:#fff"></select></label></div>
 <nav id="abas" aria-label="Telas"></nav></div></header>
 <main id="tela" aria-live="off"></main>
 <script>
@@ -65,19 +72,52 @@ textarea{width:100%;font:15px/1.45 Overpass,system-ui,sans-serif;color:inherit;b
    Valores em centavos. Dias: 0 = segunda ... 4 = sexta. */
 var Regras = (function () {
   var DIAS = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta'];
+  /* Até config.maximo pessoas por carro a escolha é livre. Daí até LIMITE, só com o responsável. */
+  var LIMITE = 5;
+  /* motoristas confirmam os dias > passageiros escolhem o carro > motoristas fecham o carro */
+  var MONTAGEM = ['motoristas', 'passageiros', 'fechamento'];
 
   function novaSemana(inicio) {
     return {
-      inicio: inicio, etapa: 'preenchimento', respostas: {},
+      inicio: inicio, etapa: 'preenchimento', respostas: {}, avulsos: [], mudancas: [], trocas: [], contador: 0,
       dias: DIAS.map(function () { return { carros: [], semCarro: [], fechado: false, relatorio: null }; })
     };
   }
+  /* Completa dados gravados por versões antigas do app, sem trocar nada do que já foi preenchido. */
+  function migrar(e) {
+    var s = e.semana;
+    if (!e.config.avulso) e.config.avulso = 7000;
+    if (!e.config.avulsoMeia) e.config.avulsoMeia = 4000;
+    if (!e.config.destinos || !e.config.destinos.length) e.config.destinos = ['Matriz', 'Vila Leopoldina'];
+    if (e.config.foraConta === undefined) e.config.foraConta = false;
+    delete e.config.rateio;
+    s.avulsos = s.avulsos || []; s.mudancas = s.mudancas || []; s.contador = s.contador || 0; s.trocas = s.trocas || [];
+    if (['sugestao', 'pilotos', 'caronas', 'montagem'].indexOf(s.etapa) >= 0) {
+      s.etapa = s.dias.some(function (dia) { return dia.carros.some(function (c) { return !c.confirmado; }); }) ? 'motoristas' : 'passageiros';
+    }
+    s.dias.forEach(function (dia) {
+      dia.carros.forEach(function (c) {
+        if (c.ponto === undefined) c.ponto = (pessoa(e, c.piloto) || {}).ponto || '';
+        if (c.fechado === undefined) c.fechado = MONTAGEM.indexOf(s.etapa) < 0;
+      });
+    });
+    return e;
+  }
 
-  function pessoa(e, id) { return e.pessoas.find(function (p) { return p.id === id; }); }
+  /* Avulso de fora do grupo existe só na semana: tem nome, mas não tem acesso nem folgas. */
+  function pessoa(e, id) {
+    var igual = function (p) { return p.id === id; };
+    return e.pessoas.find(igual) || ((e.semana && e.semana.avulsos) || []).find(igual);
+  }
   function ativos(e) { return e.pessoas.filter(function (p) { return p.ativo !== false; }); }
   function resposta(e, id, d) {
     var r = e.semana.respostas[id];
     return (r && r.dias[d]) || { vai: false, dirige: false };
+  }
+  /* O primeiro destino da lista é o padrão, também para o que foi preenchido antes de existir destino. */
+  function destinoValido(e, x) { return e.config.destinos.indexOf(x) >= 0 ? x : e.config.destinos[0]; }
+  function destino(e, id, d) {
+    return destinoValido(e, (e.semana.avulsos.find(function (x) { return x.id === id; }) || resposta(e, id, d)).destino);
   }
   function quemVai(e, d) {
     return ativos(e).filter(function (p) { return resposta(e, p.id, d).vai; }).map(function (p) { return p.id; });
@@ -87,16 +127,26 @@ var Regras = (function () {
       return dia.carros.some(function (c) { return c.piloto === id; });
     }).length;
   }
-  function carrosNecessarios(e, n) { return Math.ceil(n / e.config.maximo); }
+  /* Ninguém divide carro com quem vai para outro destino. Carro fora do rateio vai só com o motorista e não conta aqui. */
+  function porDestino(e, d) {
+    var foraDo = function (id) { var c = carroDo(e.semana.dias[d], id); return !!c && !!c.fora; };
+    return e.config.destinos.map(function (x) {
+      return { destino: x, ids: doDia(e, d).filter(function (id) { return destino(e, id, d) === x && !foraDo(id); }),
+        carros: e.semana.dias[d].carros.filter(function (c) { return destino(e, c.piloto, d) === x && !c.fora; }) };
+    }).filter(function (g) { return g.ids.length; });
+  }
+  function carrosNecessarios(e, d) { return porDestino(e, d).reduce(function (s, g) { return s + Math.ceil(g.ids.length / e.config.maximo); }, 0); }
 
   function salvarResposta(e, id, r) {
     if (e.semana.etapa !== 'preenchimento') throw new Error('O preenchimento desta semana já terminou.');
+    /* Híbrido: não dirige na semana e escolhe em quais dias paga o valor de avulso. */
+    var hibrido = r.modelo === 'hibrido';
     var dias = DIAS.map(function (_, d) {
-      var x = r.dias[d] || {};
-      return { vai: !!x.vai, dirige: !!(x.vai && x.dirige) };
+      var x = r.dias[d] || {}, antes = resposta(e, id, d).destino;
+      return { vai: !!x.vai, dirige: !!(x.vai && x.dirige && !hibrido), avulso: !!(x.vai && x.avulso && hibrido), destino: destinoValido(e, x.destino === undefined ? antes : x.destino) };
     });
     var pode = dias.filter(function (x) { return x.dirige; }).length;
-    e.semana.respostas[id] = { dias: dias, quer: Math.max(0, Math.min(r.quer | 0, pode)), salvoEm: r.salvoEm || null };
+    e.semana.respostas[id] = { modelo: hibrido ? 'hibrido' : 'rodizio', dias: dias, quer: Math.max(0, Math.min(r.quer | 0, pode)), salvoEm: r.salvoEm || null };
     if (r.ponto !== undefined) pessoa(e, id).ponto = pontoValido(e, r.ponto);
   }
 
@@ -149,229 +199,435 @@ var Regras = (function () {
     e.config.pontos = novos;
   }
 
+  function ajustarDestinos(e, novos) {
+    var velhos = e.config.destinos;
+    novos = novos.map(function (x) { return x.trim(); }).filter(function (x, i, l) { return x && l.indexOf(x) === i; });
+    if (!novos.length) throw new Error('Informe pelo menos um destino.');
+    if (novos.join('\n') === velhos.join('\n')) return;
+    /* Mesma quantidade = troca de nome. Tirar ou mudar a ordem mexeria em quem já está nos carros. */
+    var nome = function (x) { var i = velhos.indexOf(x || velhos[0]); return novos.indexOf(velhos[i]) >= 0 ? velhos[i] : novos.length === velhos.length ? novos[i] : velhos[i]; };
+    var usados = [];
+    var cada = function (f) { Object.keys(e.semana.respostas).forEach(function (k) { e.semana.respostas[k].dias.forEach(f); }); e.semana.avulsos.forEach(f); };
+    cada(function (x) { if (x.vai !== false) usados.push(nome(destinoValido(e, x.destino))); });
+    if (e.semana.etapa !== 'encerrada' && usados.some(function (x) { return novos.indexOf(x) < 0; })) throw new Error('Há pessoas indo para o destino que você tirou. Mude o destino delas antes.');
+    cada(function (x) { x.destino = nome(destinoValido(e, x.destino)); });
+    e.config.destinos = novos;
+  }
+
   /* Quem tem mais folgas dirige primeiro. Cada dia dirigido além do primeiro
      desconta uma folga da prioridade. Se for preciso, troca alguém de dia
      para que nenhum dia fique sem piloto. */
   function escolherPilotos(e) {
-    var falta = DIAS.map(function (_, d) { return carrosNecessarios(e, quemVai(e, d).length); });
-    var escolha = DIAS.map(function () { return []; });
-    var vezes = [];
+    var vagas = {}, fixos = {}, vezes = [], chave = function (id, d) { return d + '|' + destino(e, id, d); };
+    DIAS.forEach(function (_, d) {
+      porDestino(e, d).forEach(function (g) {
+        var v = vagas[d + '|' + g.destino] = { d: d, falta: Math.ceil(g.ids.length / e.config.maximo), quem: [] }, id = g.ids[0];
+        if (sozinho(e, d, id)) { v.quem.push(id); v.falta = 0; fixos[id] = (fixos[id] || 0) + 1; }
+      });
+    });
     ativos(e).forEach(function (p, ordem) {
       var r = e.semana.respostas[p.id];
       if (!r) return;
-      for (var j = 0; j < r.quer; j++) vezes.push({ id: p.id, vez: j, peso: p.folgas - j, ordem: ordem });
+      for (var j = fixos[p.id] || 0; j < r.quer; j++) vezes.push({ id: p.id, vez: j, peso: p.folgas - j, ordem: ordem });
     });
     vezes.sort(function (a, b) { return b.peso - a.peso || a.vez - b.vez || a.ordem - b.ordem; });
 
     function encaixar(id, vistos) {
       for (var d = 0; d < DIAS.length; d++) {
-        if (vistos[d] || !resposta(e, id, d).dirige || escolha[d].indexOf(id) >= 0) continue;
-        vistos[d] = true;
-        if (escolha[d].length < falta[d]) { escolha[d].push(id); return true; }
-        for (var i = 0; i < escolha[d].length; i++) {
-          var outro = escolha[d][i];
-          escolha[d][i] = id;
+        if (!resposta(e, id, d).dirige) continue;
+        var k = chave(id, d), v = vagas[k];
+        if (vistos[k] || !v || !v.falta || v.quem.indexOf(id) >= 0) continue;
+        vistos[k] = true;
+        if (v.quem.length < v.falta) { v.quem.push(id); return true; }
+        for (var i = 0; i < v.quem.length; i++) {
+          var outro = v.quem[i];
+          v.quem[i] = id;
           if (encaixar(outro, vistos)) return true;
-          escolha[d][i] = outro;
+          v.quem[i] = outro;
         }
       }
       return false;
     }
     vezes.forEach(function (v) { encaixar(v.id, {}); });
-    return escolha;
-  }
-
-  /* Distribui os caronas: junta quem sai do mesmo ponto, evita piloto sozinho,
-     equilibra os carros e, ao refazer um dia, mexe no menor número de pessoas. */
-  function montarCarros(e, ids, pilotos, antes) {
-    var max = e.config.maximo;
-    var carros = pilotos.map(function (p) { return [p]; });
-    var fora = [];
-    var caronas = ids.filter(function (id) { return pilotos.indexOf(id) < 0; });
-    var pilotoAntes = {};
-    (antes || []).forEach(function (c) { c.caronas.forEach(function (x) { pilotoAntes[x.id] = c.piloto; }); });
-
-    function nota(carro) {
-      var s = carro.length === 1 ? -1000 : 0;
-      s -= carro.length * carro.length;
-      for (var i = 0; i < carro.length; i++) {
-        if (i && pilotoAntes[carro[i]] === carro[0]) s += 40;
-        for (var j = i + 1; j < carro.length; j++) {
-          var pi = pessoa(e, carro[i]).ponto;
-          if (pi && pi === pessoa(e, carro[j]).ponto) s += 10;
-        }
-      }
-      return s;
-    }
-    caronas.forEach(function (id) {
-      var melhor = null, ganho = -Infinity;
-      carros.forEach(function (c) {
-        if (c.length >= max) return;
-        var g = nota(c.concat(id)) - nota(c);
-        if (g > ganho) { ganho = g; melhor = c; }
-      });
-      (melhor || fora).push(id);
+    return DIAS.map(function (_, d) {
+      return Object.keys(vagas).filter(function (k) { return vagas[k].d === d; }).reduce(function (l, k) { return l.concat(vagas[k].quem); }, []);
     });
-    var mudou = true, voltas = 0;
-    while (mudou && voltas++ < 100) {
-      mudou = false;
-      for (var a = 0; a < carros.length; a++) for (var b = 0; b < carros.length; b++) {
-        if (a === b) continue;
-        for (var i = 1; i < carros[a].length; i++) {
-          var A = carros[a], B = carros[b], base = nota(A) + nota(B);
-          var semI = A.filter(function (_, k) { return k !== i; });
-          if (B.length < max && nota(semI) + nota(B.concat(A[i])) > base) {
-            carros[b] = B.concat(A[i]); carros[a] = semI; mudou = true; break;
-          }
-          for (var j = 1; j < B.length; j++) {
-            var A2 = A.slice(), B2 = B.slice();
-            A2[i] = B[j]; B2[j] = A[i];
-            if (nota(A2) + nota(B2) > base) { carros[a] = A2; carros[b] = B2; mudou = true; break; }
-          }
-          if (mudou) break;
-        }
-      }
-    }
-    return {
-      semCarro: fora,
-      carros: carros.map(function (c) {
-        var velho = (antes || []).find(function (x) { return x.piloto === c[0]; });
-        return {
-          piloto: c[0], confirmado: !!(velho && velho.confirmado),
-          caronas: c.slice(1).map(function (id) {
-            var x = velho && velho.caronas.find(function (y) { return y.id === id; });
-            return { id: id, validado: !!(x && x.validado) };
-          })
-        };
-      })
-    };
+  }
+  /* Única pessoa do grupo em um destino diferente do padrão: só chega lá dirigindo. */
+  function sozinho(e, d, id) {
+    var x = destino(e, id, d), r = e.semana.respostas[id];
+    return x !== e.config.destinos[0] && !!r && r.modelo !== 'hibrido' && doDia(e, d).filter(function (i) { return destino(e, i, d) === x; }).length === 1;
   }
 
-  function sugerir(e) {
-    var pilotos = escolherPilotos(e);
-    e.semana.dias.forEach(function (dia, d) {
-      var m = montarCarros(e, quemVai(e, d), pilotos[d], []);
-      dia.carros = m.carros; dia.semCarro = m.semCarro;
-    });
-    e.semana.etapa = 'sugestao';
+  /* ---------- carros do dia ---------- */
+  function doDia(e, d) {
+    return quemVai(e, d).concat(e.semana.avulsos.filter(function (x) { return x.d === d; }).map(function (x) { return x.id; }));
   }
-
+  function carroDe(dia, id) {
+    return dia.carros.find(function (c) { return c.piloto === id || c.caronas.some(function (x) { return x.id === id; }); });
+  }
+  function carroDo(dia, piloto) { return dia.carros.find(function (c) { return c.piloto === piloto; }); }
+  function novoCarro(e, id) {
+    var pronto = e.semana.etapa === 'andamento';
+    return { piloto: id, confirmado: pronto, fechado: pronto, ponto: pessoa(e, id).ponto || '', caronas: [] };
+  }
+  /* Tira dos carros quem não vai mais e recalcula quem está sem carro. */
+  function arrumar(e, d) {
+    var dia = e.semana.dias[d], ids = doDia(e, d), vai = function (id) { return ids.indexOf(id) >= 0; };
+    dia.carros = dia.carros.filter(function (c) { return vai(c.piloto); });
+    dia.carros.forEach(function (c) { c.caronas = c.caronas.filter(function (x) { return vai(x.id) && destino(e, x.id, d) === destino(e, c.piloto, d); }); });
+    dia.semCarro = ids.filter(function (id) { return !carroDe(dia, id); });
+    e.semana.trocas = e.semana.trocas.filter(function (t) { return t.recusada || trocaPossivel(e, t); });
+  }
+  function emMontagem(e) { return MONTAGEM.indexOf(e.semana.etapa) >= 0; }
   function abertoParaMudar(e, d) {
-    if (['sugestao', 'pilotos', 'caronas', 'andamento'].indexOf(e.semana.etapa) < 0) throw new Error('Esta etapa não aceita mudanças.');
+    if (!emMontagem(e) && e.semana.etapa !== 'andamento') throw new Error('Esta etapa não aceita mudanças.');
     if (e.semana.dias[d].fechado) throw new Error('Este dia já foi fechado.');
   }
+  function exige(e, etapas) { if (etapas.indexOf(e.semana.etapa) < 0) throw new Error('A semana mudou de etapa. Confira a tela atualizada.'); }
+  function pessoasNoCarro(c) { return c.caronas.length + 1; }
+  function tirarDosCarros(dia, id) {
+    dia.carros = dia.carros.filter(function (c) { return c.piloto !== id; });
+    dia.carros.forEach(function (c) { c.caronas = c.caronas.filter(function (x) { return x.id !== id; }); });
+  }
+  function carroCom(e, d, piloto, teto) {
+    var c = carroDo(e.semana.dias[d], piloto);
+    if (!c) throw new Error('Esse carro não existe mais.');
+    if (c.fora) throw new Error('Esse carro está fora do rateio e vai sem passageiros.');
+    if (pessoasNoCarro(c) >= teto) throw new Error('Esse carro já está cheio. Escolha outro.');
+    return c;
+  }
+  function mesmoDestino(e, d, a, b) { if (destino(e, a, d) !== destino(e, b, d)) throw new Error('Esse carro vai para outro destino.'); }
+  function colocar(e, d, id, piloto, teto) {
+    var dia = e.semana.dias[d];
+    if (carroDo(dia, id)) throw new Error('Quem dirige não pode mudar de carro.');
+    if (doDia(e, d).indexOf(id) < 0) throw new Error('Essa pessoa não vai neste dia.');
+    if (carroDo(dia, piloto) && carroDe(dia, id) === carroDo(dia, piloto)) throw new Error('Essa pessoa já está nesse carro.');
+    mesmoDestino(e, d, id, piloto);
+    var alvo = carroCom(e, d, piloto, teto);
+    tirarDosCarros(dia, id);
+    alvo.caronas.push({ id: id });
+    arrumar(e, d);
+  }
+  function ehAvulso(e, id) { return e.semana.avulsos.some(function (x) { return x.id === id; }); }
+  /* Falta motorista quando nem com 5 por carro cabe todo mundo. */
+  function faltaMotorista(e, d) { return porDestino(e, d).some(function (g) { return g.ids.length > g.carros.length * LIMITE; }); }
 
-  function refazerDia(e, d) {
-    abertoParaMudar(e, d);
-    var dia = e.semana.dias[d], ids = quemVai(e, d), n = carrosNecessarios(e, ids.length);
-    var peso = function (id) { return pessoa(e, id).folgas - diasDirigindo(e, id); };
-    var pilotos = dia.carros.map(function (c) { return c.piloto; })
-      .filter(function (id) { var r = resposta(e, id, d); return r.vai && r.dirige; });
-    if (pilotos.length > n) {
-      var conf = function (id) { return dia.carros.find(function (c) { return c.piloto === id; }).confirmado ? 1 : 0; };
-      pilotos.sort(function (a, b) { return conf(b) - conf(a) || peso(b) - peso(a); });
-      pilotos = pilotos.slice(0, n);
+  /* Passa sozinho para a próxima etapa quando todos responderam. */
+  function avancar(e) {
+    var s = e.semana, todos = function (f) { return s.dias.every(f); };
+    var confirmados = todos(function (dia) { return dia.carros.every(function (c) { return c.confirmado; }); });
+    if (s.etapa === 'motoristas' && confirmados && !trocasPendentes(e).length && todos(function (_, d) { return !faltaMotorista(e, d); })) s.etapa = 'passageiros';
+    if (s.etapa === 'passageiros' && confirmados && todos(function (dia) { return !dia.semCarro.length; })
+      && !mudancasPendentes(e).some(function (m) { return m.tipo === 'trocar'; })) s.etapa = 'fechamento';
+  }
+
+  /* ---------- etapa 2: motoristas ---------- */
+  function sugerir(e) {
+    var pilotos = escolherPilotos(e);
+    e.semana.etapa = 'motoristas';
+    e.semana.dias.forEach(function (dia, d) {
+      dia.carros = pilotos[d].map(function (id) { e.semana.respostas[id].dias[d].dirige = true; return novoCarro(e, id); });
+      arrumar(e, d);
+    });
+  }
+  /* Se um motorista desiste durante a montagem, sugere o próximo com mais folgas. */
+  function completarMotoristas(e, d) {
+    var dia = e.semana.dias[d], peso = function (id) { return pessoa(e, id).folgas - diasDirigindo(e, id); };
+    porDestino(e, d).forEach(function (g) {
+      g.ids.filter(function (id) {
+        return !ehAvulso(e, id) && resposta(e, id, d).dirige && !carroDo(dia, id) && diasDirigindo(e, id) < e.semana.respostas[id].quer;
+      }).sort(function (a, b) { return peso(b) - peso(a); })
+        .slice(0, Math.max(0, Math.ceil(g.ids.length / e.config.maximo) - g.carros.length)).forEach(function (id) {
+          tirarDosCarros(dia, id); dia.carros.push(novoCarro(e, id));
+        });
+    });
+    arrumar(e, d);
+  }
+  function meuCarro(e, id, d) {
+    if (!emMontagem(e)) throw new Error('A semana já foi fechada pelo responsável.');
+    var c = carroDo(e.semana.dias[d], id);
+    if (!c) throw new Error('Você não é mais motorista neste dia.');
+    return c;
+  }
+  function confirmarPiloto(e, id, d) {
+    meuCarro(e, id, d).confirmado = true;
+    e.semana.trocas = e.semana.trocas.filter(function (t) { return t.de !== id || t.d !== d; });
+    avancar(e);
+  }
+  /* t: quem dirige em d troca com quem dirige em dp. Os dois precisam ir nos dois dias. */
+  function trocaPossivel(e, t) {
+    var a = e.semana.dias[t.d], b = e.semana.dias[t.dp];
+    return !!(t.d !== t.dp && t.de !== t.para && carroDo(a, t.de) && !carroDo(a, t.para) && carroDo(b, t.para) && !carroDo(b, t.de)
+      && resposta(e, t.para, t.d).vai && resposta(e, t.de, t.dp).vai
+      && destino(e, t.de, t.d) === destino(e, t.para, t.d) && destino(e, t.de, t.dp) === destino(e, t.para, t.dp));
+  }
+  function trocasPendentes(e) { return e.semana.trocas.filter(function (t) { return !t.recusada; }); }
+  function opcoesDeTroca(e, id, d) {
+    var l = [];
+    e.semana.dias.forEach(function (dia, dp) {
+      dia.carros.forEach(function (c) { if (trocaPossivel(e, { de: id, d: d, para: c.piloto, dp: dp })) l.push({ para: c.piloto, dp: dp }); });
+    });
+    return l;
+  }
+  function pedirTroca(e, id, d, para, dp) {
+    exige(e, ['motoristas']);
+    var t = { n: 0, de: id, d: d, para: para, dp: dp, recusada: false };
+    if (!trocaPossivel(e, t)) throw new Error('Essa troca não é mais possível. Escolha outra.');
+    t.n = ++e.semana.contador;
+    e.semana.trocas = e.semana.trocas.filter(function (x) { return x.de !== id || x.d !== d; }).concat(t);
+    carroDo(e.semana.dias[d], id).confirmado = false;
+  }
+  function achaTroca(e, n) {
+    exige(e, ['motoristas']);
+    var t = trocasPendentes(e).find(function (x) { return x.n === n; });
+    if (!t) throw new Error('Esse pedido de troca não existe mais.');
+    return t;
+  }
+  function responderTroca(e, id, n, aceita) {
+    var t = achaTroca(e, n);
+    if (t.para !== id) throw new Error('Esse pedido é para outra pessoa.');
+    if (!aceita) { t.recusada = true; return; }
+    if (!trocaPossivel(e, t)) throw new Error('Essa troca não é mais possível.');
+    [[t.d, t.de, t.para], [t.dp, t.para, t.de]].forEach(function (x) {
+      var dia = e.semana.dias[x[0]], r = e.semana.respostas[x[2]].dias[x[0]], velho = carroDo(dia, x[1]), i = dia.carros.indexOf(velho);
+      r.dirige = true; r.avulso = false;
+      var novo = novoCarro(e, x[2]); novo.confirmado = true;
+      novo.caronas = velho.caronas.filter(function (y) { return y.id !== x[2]; });
+      dia.carros.forEach(function (c) { c.caronas = c.caronas.filter(function (y) { return y.id !== x[2]; }); });
+      dia.carros[i] = novo;
+    });
+    e.semana.trocas = e.semana.trocas.filter(function (x) { return x !== t; });
+    arrumar(e, t.d); arrumar(e, t.dp); avancar(e);
+  }
+  function cancelarTroca(e, id, n) {
+    var t = achaTroca(e, n);
+    if (t.de !== id) throw new Error('Esse pedido é de outra pessoa.');
+    e.semana.trocas = e.semana.trocas.filter(function (x) { return x !== t; });
+  }
+
+  /* ---------- etapa 4: motoristas fecham os carros ---------- */
+  function fecharCarro(e, piloto, d, ponto) {
+    exige(e, ['fechamento']);
+    var c = meuCarro(e, piloto, d);
+    if (!pontoValido(e, ponto)) throw new Error('Escolha o ponto de partida.');
+    c.confirmado = true; c.ponto = ponto; c.fechado = true;
+  }
+  function reabrirCarro(e, piloto, d) { exige(e, ['fechamento']); meuCarro(e, piloto, d).fechado = false; }
+
+  /* ---------- mudanças ----------
+     tipos: naovou, vou, naodirijo, destino, fora (do rateio), trocar (escolher carro), avulso.
+     Durante a montagem valem na hora. Esperam o responsável: a 5ª pessoa em um carro
+     e qualquer mudança depois que a semana foi fechada. */
+  /* Fora do rateio: o motorista banca a própria viagem, sem receber nem pagar aos outros carros. */
+  function podeFora(e, m) {
+    var c = carroDo(e.semana.dias[m.d], m.id);
+    if (!c) throw new Error('Essa pessoa não é motorista neste dia.');
+    if (!!c.fora === !!m.fora) throw new Error('O rateio deste carro já está assim.');
+    if (m.fora && c.caronas.length) throw new Error('Só um carro sem passageiros pode ficar fora do rateio.');
+    return c;
+  }
+  function aplicar(e, m, teto) {
+    abertoParaMudar(e, m.d);
+    var s = e.semana, dia = s.dias[m.d], r;
+    if (m.tipo === 'avulso') {
+      if (m.para) carroCom(e, m.d, m.para, teto);
+      var novo = { id: 'a' + (++s.contador), nome: m.nome, meia: !!m.meia, d: m.d, destino: m.para ? destino(e, m.para, m.d) : e.config.destinos[0] };
+      s.avulsos.push(novo);
+      if (m.para) colocar(e, m.d, novo.id, m.para, teto); else arrumar(e, m.d);
+      return;
     }
-    ids.filter(function (id) {
-      return pilotos.indexOf(id) < 0 && resposta(e, id, d).dirige && diasDirigindo(e, id) < e.semana.respostas[id].quer;
-    }).sort(function (a, b) { return peso(b) - peso(a); })
-      .slice(0, Math.max(0, n - pilotos.length)).forEach(function (id) { pilotos.push(id); });
-    var m = montarCarros(e, ids, pilotos, dia.carros);
-    dia.carros = m.carros; dia.semCarro = m.semCarro;
+    if (m.tipo === 'vou') {
+      if (!s.respostas[m.id]) s.respostas[m.id] = { modelo: 'rodizio', dias: DIAS.map(function () { return { vai: false, dirige: false, avulso: false }; }), quer: 0, salvoEm: null };
+      r = s.respostas[m.id];
+      if (r.dias[m.d].vai) throw new Error('Essa pessoa já vai neste dia.');
+      if (m.para) carroCom(e, m.d, m.para, teto);
+      r.dias[m.d] = { vai: true, dirige: false, avulso: r.modelo === 'hibrido', destino: destino(e, m.id, m.d) };
+      if (m.para) colocar(e, m.d, m.id, m.para, teto);
+    } else {
+      if (!resposta(e, m.id, m.d).vai) throw new Error('Essa pessoa não vai neste dia.');
+      r = s.respostas[m.id];
+      if (m.tipo === 'naovou') { r.dias[m.d] = { vai: false, dirige: false, avulso: false, destino: destino(e, m.id, m.d) }; tirarDosCarros(dia, m.id); }
+      else if (m.tipo === 'naodirijo') {
+        if (!carroDo(dia, m.id)) throw new Error('Essa pessoa não é motorista neste dia.');
+        r.dias[m.d].dirige = false; tirarDosCarros(dia, m.id);
+      } else if (m.tipo === 'fora') podeFora(e, m).fora = !!m.fora;
+      else if (m.tipo === 'destino') {
+        if (e.config.destinos.indexOf(m.destino) < 0) throw new Error('Esse destino não está na lista.');
+        r.dias[m.d].destino = m.destino;
+        var meu = carroDo(dia, m.id);
+        if (meu) meu.caronas.forEach(function (x) { if (ehAvulso(e, x.id)) pessoa(e, x.id).destino = m.destino; });
+        else if (sozinho(e, m.d, m.id)) { tirarDosCarros(dia, m.id); r.dias[m.d].dirige = true; dia.carros.push(novoCarro(e, m.id)); }
+      } else if (m.tipo === 'trocar') colocar(e, m.d, m.id, m.para, teto);
+      else throw new Error('Mudança desconhecida.');
+    }
+    arrumar(e, m.d);
+    if (emMontagem(e) && m.tipo !== 'trocar') completarMotoristas(e, m.d);
+  }
+  function mudancasPendentes(e) { return e.semana.mudancas.filter(function (x) { return x.situacao === 'pendente'; }); }
+  function mudar(e, m, doResponsavel) {
+    abertoParaMudar(e, m.d);
+    var s = e.semana, montagem = emMontagem(e), alvo = m.para && carroDo(s.dias[m.d], m.para);
+    if (m.tipo === 'avulso') {
+      m.nome = String(m.nome || '').trim().slice(0, 40);
+      if (!m.nome) throw new Error('Escreva o nome do avulso.');
+    }
+    if (montagem && !doResponsavel) {
+      if (m.tipo === 'trocar') {
+        exige(e, ['passageiros', 'fechamento']);
+        if (alvo && alvo.fechado) throw new Error('Esse carro já foi fechado. Escolha outro.');
+      }
+      if (m.tipo === 'avulso') { exige(e, ['fechamento']); if (m.para !== m.id || !alvo) throw new Error('Só o motorista do carro pode incluir um avulso nesta etapa.'); }
+    }
+    var quinta = montagem && alvo && pessoasNoCarro(alvo) >= e.config.maximo && pessoasNoCarro(alvo) < LIMITE;
+    var minhas = mudancasPendentes(e).filter(function (x) { return x.id === m.id && x.d === m.d && (m.tipo === 'avulso' ? x.nome === m.nome : x.tipo !== 'avulso'); });
+    if (doResponsavel || (montagem && !quinta)) {
+      aplicar(e, m, doResponsavel ? LIMITE : e.config.maximo);
+      minhas.forEach(function (x) { x.situacao = 'cancelada'; });
+      avancar(e);
+      return;
+    }
+    if (minhas.length && !montagem) throw new Error('Já existe um pedido seu para este dia. Cancele o anterior para fazer outro.');
+    if (m.tipo === 'vou' ? resposta(e, m.id, m.d).vai : m.tipo !== 'avulso' && !resposta(e, m.id, m.d).vai) throw new Error('Confira o dia e tente de novo.');
+    if (m.tipo === 'trocar' && carroDo(s.dias[m.d], m.id)) throw new Error('Quem dirige não pode mudar de carro.');
+    if (m.tipo === 'trocar') mesmoDestino(e, m.d, m.id, m.para);
+    if (m.tipo === 'fora') podeFora(e, m);
+    if (m.tipo === 'destino' && (e.config.destinos.indexOf(m.destino) < 0 || m.destino === destino(e, m.id, m.d))) throw new Error('Escolha outro destino.');
+    if (m.para) { var c = carroCom(e, m.d, m.para, LIMITE); if (m.tipo === 'trocar' && carroDe(s.dias[m.d], m.id) === c) throw new Error('Você já está nesse carro.'); }
+    minhas.forEach(function (x) { x.situacao = 'cancelada'; });
+    s.mudancas.unshift({ n: ++s.contador, d: m.d, tipo: m.tipo, id: m.id, para: m.para || null, nome: m.nome || null, destino: m.destino || null, fora: !!m.fora, meia: !!m.meia, quinta: !!(alvo && pessoasNoCarro(alvo) >= e.config.maximo), quando: m.quando || null, situacao: 'pendente' });
+  }
+  function mudancaPendente(e, n) {
+    var m = mudancasPendentes(e).find(function (x) { return x.n === n; });
+    if (!m) throw new Error('Esse pedido não está mais pendente.');
+    return m;
+  }
+  function decidir(e, n, aceita) {
+    var m = mudancaPendente(e, n);
+    if (aceita) aplicar(e, m, LIMITE);
+    m.situacao = aceita ? 'aprovada' : 'recusada';
+    avancar(e);
+  }
+  function desistir(e, id, n) {
+    var m = mudancaPendente(e, n);
+    if (m.id !== id) throw new Error('Esse pedido é de outra pessoa.');
+    m.situacao = 'cancelada'; avancar(e);
+  }
+
+  /* ---------- responsável ---------- */
+  function definirPiloto(e, d, id, sai) {
+    abertoParaMudar(e, d);
+    var dia = e.semana.dias[d], velho = sai && carroDo(dia, sai);
+    if (quemVai(e, d).indexOf(id) < 0) throw new Error('Essa pessoa não vai neste dia.');
+    if (carroDo(dia, id)) throw new Error('Essa pessoa já dirige neste dia.');
+    if (sai && !velho) throw new Error('Esse carro não existe mais.');
+    if (sai) mesmoDestino(e, d, id, sai);
+    var x = e.semana.respostas[id].dias[d]; x.dirige = true; x.avulso = false;
+    tirarDosCarros(dia, id);
+    var c = novoCarro(e, id);
+    if (velho) {
+      c.caronas = velho.caronas.concat(e.semana.etapa === 'motoristas' ? [] : { id: sai });
+      dia.carros[dia.carros.indexOf(velho)] = c;
+    } else dia.carros.push(c);
+    arrumar(e, d);
+  }
+  function dispensar(e, d, id) {
+    abertoParaMudar(e, d);
+    if (!carroDo(e.semana.dias[d], id)) throw new Error('Esse carro não existe mais.');
+    tirarDosCarros(e.semana.dias[d], id); arrumar(e, d); avancar(e);
+  }
+  function mover(e, d, id, piloto) { abertoParaMudar(e, d); colocar(e, d, id, piloto, LIMITE); avancar(e); }
+  function tirarAvulso(e, d, id, piloto) {
+    abertoParaMudar(e, d);
+    if (!ehAvulso(e, id)) throw new Error('Esse avulso não está mais na lista.');
+    if (piloto) { exige(e, ['fechamento']); if (carroDe(e.semana.dias[d], id) !== meuCarro(e, piloto, d)) throw new Error('Esse avulso não está no seu carro.'); }
+    e.semana.avulsos = e.semana.avulsos.filter(function (x) { return x.id !== id; }); arrumar(e, d); avancar(e);
+  }
+  function definirPonto(e, d, piloto, ponto) {
+    abertoParaMudar(e, d);
+    var c = carroDo(e.semana.dias[d], piloto);
+    if (!c) throw new Error('Esse carro não existe mais.');
+    if (!pontoValido(e, ponto)) throw new Error('Escolha o ponto de partida.');
+    c.ponto = ponto;
+  }
+  /* Põe quem está sem carro onde há lugar, de preferência no mesmo ponto; a 5ª vaga só no fim. */
+  function distribuir(e) {
+    exige(e, ['passageiros', 'fechamento']);
+    e.semana.dias.forEach(function (dia, d) {
+      dia.semCarro.slice().forEach(function (id) {
+        var p = pessoa(e, id).ponto;
+        var nota = function (c) { return (p && p === c.ponto ? 10 : 0) - c.caronas.length - (pessoasNoCarro(c) >= e.config.maximo ? 100 : 0); };
+        var livres = dia.carros.filter(function (c) { return !c.fora && pessoasNoCarro(c) < LIMITE && destino(e, c.piloto, d) === destino(e, id, d); }).sort(function (a, b) { return nota(b) - nota(a); });
+        if (livres.length) colocar(e, d, id, livres[0].piloto, LIMITE);
+      });
+    });
     avancar(e);
   }
 
   function pendentes(e) {
-    var p = { pilotos: [], caronas: [], semCarro: [] };
+    var p = { pilotos: [], semCarro: [], abertos: [], falta: [], trocas: trocasPendentes(e), mudancas: mudancasPendentes(e) };
     e.semana.dias.forEach(function (dia, d) {
       if (dia.fechado) return;
       dia.carros.forEach(function (c) {
         if (!c.confirmado) p.pilotos.push({ id: c.piloto, dia: d });
-        c.caronas.forEach(function (x) { if (!x.validado) p.caronas.push({ id: x.id, dia: d }); });
+        if (!c.fechado) p.abertos.push({ id: c.piloto, dia: d });
       });
       dia.semCarro.forEach(function (id) { p.semCarro.push({ id: id, dia: d }); });
+      if (faltaMotorista(e, d)) p.falta.push(d);
     });
     return p;
   }
-
-  function avancar(e) {
-    var p = pendentes(e), s = e.semana;
-    if (s.etapa === 'pilotos' && !p.pilotos.length && !p.semCarro.length) s.etapa = 'caronas';
-    if (s.etapa === 'caronas' && !p.pilotos.length && !p.caronas.length && !p.semCarro.length) s.etapa = 'andamento';
-  }
-
   function publicar(e) {
-    if (e.semana.etapa !== 'sugestao') throw new Error('Não há sugestão para publicar.');
-    if (pendentes(e).semCarro.length) throw new Error('Ainda há pessoas sem carro.');
-    e.semana.etapa = 'pilotos'; avancar(e);
+    exige(e, ['fechamento']);
+    var p = pendentes(e);
+    if (p.semCarro.length) throw new Error('Ainda há pessoas sem carro.');
+    if (p.abertos.length) throw new Error('Ainda há motoristas que não fecharam o carro.');
+    e.semana.etapa = 'andamento';
+  }
+  /* Prazo acabou: o responsável segue para a próxima etapa com o que há. */
+  function seguir(e) {
+    var s = e.semana, et = s.etapa;
+    exige(e, MONTAGEM);
+    if (pendentes(e).falta.length) throw new Error('Falta motorista em ' + pendentes(e).falta.map(function (d) { return DIAS[d].toLowerCase(); }).join(', ') + '. Escolha na tela Carros.');
+    s.dias.forEach(function (dia) { dia.carros.forEach(function (c) { c.confirmado = true; }); });
+    if (et === 'motoristas') { s.trocas = []; avancar(e); return; }
+    mudancasPendentes(e).forEach(function (m) { if (m.tipo === 'trocar') m.situacao = 'recusada'; });
+    distribuir(e);
+    if (et === 'passageiros') return;
+    s.dias.forEach(function (dia) { dia.carros.forEach(function (c) { c.fechado = true; }); });
+    publicar(e);
   }
 
-  function confirmarPiloto(e, id, d) {
-    abertoParaMudar(e, d);
-    var c = e.semana.dias[d].carros.find(function (x) { return x.piloto === id; });
-    if (!c) throw new Error('Você não é mais piloto neste dia.');
-    c.confirmado = true; avancar(e);
-  }
-  function validarCarona(e, id, d) {
-    abertoParaMudar(e, d);
-    var ok = false;
-    e.semana.dias[d].carros.forEach(function (c) {
-      c.caronas.forEach(function (x) { if (x.id === id) { x.validado = true; ok = true; } });
-    });
-    if (!ok) throw new Error('Você não está mais neste carro.');
-    avancar(e);
-  }
-  function recusarDirecao(e, id, d) {
-    abertoParaMudar(e, d);
-    e.semana.respostas[id].dias[d].dirige = false;
-    refazerDia(e, d);
-  }
-  function mudarPresenca(e, id, d, vai) {
-    abertoParaMudar(e, d);
-    if (!e.semana.respostas[id]) e.semana.respostas[id] = { dias: DIAS.map(function () { return { vai: false, dirige: false }; }), quer: 0, salvoEm: null };
-    e.semana.respostas[id].dias[d] = { vai: vai, dirige: false };
-    refazerDia(e, d);
-  }
-  function trocarCarro(e, id, d, piloto) {
-    abertoParaMudar(e, d);
-    var dia = e.semana.dias[d], alvo = dia.carros.find(function (c) { return c.piloto === piloto; });
-    if (!alvo) throw new Error('Esse carro não existe mais.');
-    if (alvo.caronas.length + 1 >= e.config.maximo) throw new Error('Esse carro já está cheio.');
-    if (dia.carros.some(function (c) { return c.piloto === id; })) throw new Error('Quem dirige não pode mudar de carro.');
-    dia.carros.forEach(function (c) { c.caronas = c.caronas.filter(function (x) { return x.id !== id; }); });
-    dia.semCarro = dia.semCarro.filter(function (x) { return x !== id; });
-    alvo.caronas.push({ id: id, validado: false });
-    avancar(e);
-  }
-  /* Escolha manual do responsável. Com "sai", o novo piloto assume aquele carro. */
-  function definirPiloto(e, d, id, sai) {
-    abertoParaMudar(e, d);
-    var dia = e.semana.dias[d];
-    if (quemVai(e, d).indexOf(id) < 0) throw new Error('Essa pessoa não vai neste dia.');
-    if (dia.carros.some(function (c) { return c.piloto === id; })) throw new Error('Essa pessoa já dirige neste dia.');
-    e.semana.respostas[id].dias[d].dirige = true;
-    var pilotos = dia.carros.map(function (c) { return c.piloto === sai ? id : c.piloto; });
-    if (sai === undefined || sai === null) pilotos.push(id);
-    var antes = dia.carros.map(function (c) {
-      if (c.piloto !== sai) return c;
-      return { piloto: id, confirmado: false, caronas: c.caronas.filter(function (x) { return x.id !== id; }).concat({ id: sai, validado: false }) };
-    });
-    var m = montarCarros(e, quemVai(e, d), pilotos, antes);
-    dia.carros = m.carros; dia.semCarro = m.semCarro;
-    avancar(e);
-  }
-
-  /* carros: [{piloto, caronas:[ids]}]. Custo total do dia dividido por todos.
-     Cada carona paga ao piloto do próprio carro; pilotos acertam a diferença. */
-  function pagamentos(carros, valor) {
-    var n = carros.reduce(function (s, c) { return s + 1 + c.caronas.length; }, 0);
-    var k = carros.length;
-    if (!n) return { pessoas: 0, carros: 0, porPessoa: 0, transferencias: [] };
-    var parte = Math.round(k * valor / n), total = parte * (n - k), t = [];
+  /* carros: [{piloto, caronas:[ids]}]. avulsos: {id: valor fixo que paga}.
+     O que os avulsos pagam abate o custo do dia, e o resto é dividido por igual entre os demais.
+     Cada passageiro paga ao motorista do próprio carro; os motoristas acertam a diferença.
+     Ninguém lucra: se os avulsos passam do custo do dia, diminuem na mesma proporção até
+     somar o custo, e os demais não pagam. Devolve em avulsos o que cada um pagou de fato. */
+  function pagamentos(carros, valor, avulsos) {
+    avulsos = avulsos || {};
+    var fixo = function (id) { return Object.prototype.hasOwnProperty.call(avulsos, id); };
+    var n = 0, a = 0, k = carros.length, t = [], total = 0, abate = 0;
+    carros.forEach(function (c) { n += 1 + c.caronas.length; c.caronas.filter(fixo).forEach(function (id) { a++; abate += avulsos[id]; }); });
+    if (!n) return { pessoas: 0, carros: 0, porPessoa: 0, avulsos: {}, transferencias: [] };
+    var custo = k * valor;
+    if (abate > custo) {
+      var ids = Object.keys(avulsos).filter(function (id) { return carros.some(function (c) { return c.caronas.indexOf(id) >= 0; }); });
+      var menor = {}, resta = custo;
+      ids.forEach(function (id) { menor[id] = Math.floor(avulsos[id] * custo / abate); resta -= menor[id]; });
+      for (var i = 0; resta > 0; i++, resta--) menor[ids[i % ids.length]]++;
+      avulsos = menor; abate = custo;
+    }
+    var parte = Math.round((custo - abate) / (n - a));
+    carros.forEach(function (c) { c.caronas.forEach(function (id) { total += fixo(id) ? avulsos[id] : parte; }); });
     var saldos = carros.map(function (c, i) {
-      c.caronas.forEach(function (id) { t.push({ de: id, para: c.piloto, valor: parte, acerto: false }); });
+      var recebido = 0;
+      c.caronas.forEach(function (id) {
+        var v = fixo(id) ? avulsos[id] : parte;
+        recebido += v;
+        if (v) t.push({ de: id, para: c.piloto, valor: v, acerto: false });
+      });
       var devido = Math.floor(total / k) + (i < total % k ? 1 : 0);
-      return { id: c.piloto, saldo: parte * c.caronas.length - devido };
+      return { id: c.piloto, saldo: recebido - devido };
     });
     var paga = saldos.filter(function (s) { return s.saldo > 0; }), recebe = saldos.filter(function (s) { return s.saldo < 0; });
     while (paga.length && recebe.length) {
@@ -381,7 +637,7 @@ var Regras = (function () {
       if (!paga[0].saldo) paga.shift();
       if (!recebe[0].saldo) recebe.shift();
     }
-    return { pessoas: n, carros: k, porPessoa: parte, transferencias: t };
+    return { pessoas: n, carros: k, porPessoa: parte, avulsos: avulsos, transferencias: t };
   }
 
   function fecharDia(e, d, faltaram) {
@@ -389,12 +645,19 @@ var Regras = (function () {
     var dia = e.semana.dias[d];
     if (dia.fechado) throw new Error('Este dia já foi fechado.');
     if (dia.semCarro.length) throw new Error('Há pessoas sem carro neste dia.');
+    if (e.semana.mudancas.some(function (m) { return m.situacao === 'pendente' && m.d === d; })) throw new Error('Há uma mudança deste dia esperando a sua aprovação.');
     faltaram = faltaram || [];
-    if (dia.carros.some(function (c) { return faltaram.indexOf(c.piloto) >= 0; })) throw new Error('O piloto faltou. Escolha outro piloto antes de fechar.');
+    if (dia.carros.some(function (c) { return faltaram.indexOf(c.piloto) >= 0; })) throw new Error('O motorista faltou. Escolha outro motorista antes de fechar.');
     var foram = dia.carros.map(function (c) {
-      return { piloto: c.piloto, caronas: c.caronas.map(function (x) { return x.id; }).filter(function (id) { return faltaram.indexOf(id) < 0; }) };
+      return { piloto: c.piloto, fora: !!c.fora, caronas: c.caronas.map(function (x) { return x.id; }).filter(function (id) { return faltaram.indexOf(id) < 0; }) };
     });
-    dia.relatorio = pagamentos(foram, e.config.valor);
+    var avulsos = {};
+    foram.forEach(function (c) { c.caronas.forEach(function (id) {
+      if (ehAvulso(e, id)) avulsos[id] = pessoa(e, id).meia ? e.config.avulsoMeia : e.config.avulso;
+      else if (resposta(e, id, d).avulso) avulsos[id] = e.config.avulso;
+    }); });
+    dia.relatorio = pagamentos(foram.filter(function (c) { return !c.fora; }), e.config.valor, avulsos);
+    dia.relatorio.fora = foram.filter(function (c) { return c.fora; }).map(function (c) { return c.piloto; });
     dia.relatorio.foram = foram;
     dia.relatorio.valor = e.config.valor;
     dia.fechado = true;
@@ -404,19 +667,21 @@ var Regras = (function () {
     e.semana.dias[d].fechado = false; e.semana.dias[d].relatorio = null;
   }
 
-  /* Viajou e não dirigiu: +1. Um dia dirigindo: 0. Cada dia a mais: -1. */
-  function efeitoFolga(viajou, dirigiu) { return viajou ? 1 - dirigiu : 0; }
+  /* Viajou sem dirigir nem pagar avulso: +1. Um dia dirigindo ou pagando avulso: 0. Cada dia a mais: -1. */
+  function efeitoFolga(viajou, dias) { return viajou ? 1 - dias : 0; }
 
   function resumoFolgas(e) {
     return e.pessoas.map(function (p) {
-      var viajou = 0, dirigiu = 0;
+      var viajou = 0, dirigiu = 0, avulso = 0;
       e.semana.dias.forEach(function (dia) {
         if (!dia.fechado) return;
         dia.relatorio.foram.forEach(function (c) {
-          if (c.piloto === p.id) { viajou++; dirigiu++; } else if (c.caronas.indexOf(p.id) >= 0) viajou++;
+          /* Regra em validação com o grupo: fora do rateio, o dia não soma nem abate folga. */
+          if (c.fora && !e.config.foraConta) return;
+          if (c.piloto === p.id) { viajou++; dirigiu++; } else if (c.caronas.indexOf(p.id) >= 0) { viajou++; if ((dia.relatorio.avulsos || {})[p.id]) avulso++; }
         });
       });
-      return { id: p.id, viajou: viajou, dirigiu: dirigiu, efeito: efeitoFolga(viajou > 0, dirigiu) };
+      return { id: p.id, viajou: viajou, dirigiu: dirigiu, avulso: avulso, efeito: efeitoFolga(viajou > 0, dirigiu + avulso) };
     });
   }
   function diasAbertos(e) {
@@ -424,6 +689,7 @@ var Regras = (function () {
   }
   function encerrarSemana(e) {
     if (e.semana.etapa !== 'andamento') throw new Error('A semana não está em andamento.');
+    if (mudancasPendentes(e).length) throw new Error('Ainda há mudanças esperando a sua aprovação.');
     if (diasAbertos(e)) throw new Error('Ainda há dias para fechar.');
     var r = resumoFolgas(e);
     r.forEach(function (x) { pessoa(e, x.id).folgas += x.efeito; });
@@ -432,12 +698,16 @@ var Regras = (function () {
   }
 
   return {
-    DIAS: DIAS, ativos: ativos, ajustarPessoas: ajustarPessoas, ajustarPontos: ajustarPontos, novaSemana: novaSemana, pessoa: pessoa, resposta: resposta, quemVai: quemVai, diasDirigindo: diasDirigindo,
-    carrosNecessarios: carrosNecessarios, salvarResposta: salvarResposta, escolherPilotos: escolherPilotos, sugerir: sugerir,
-    refazerDia: refazerDia, pendentes: pendentes, publicar: publicar, confirmarPiloto: confirmarPiloto, validarCarona: validarCarona,
-    recusarDirecao: recusarDirecao, mudarPresenca: mudarPresenca, trocarCarro: trocarCarro, definirPiloto: definirPiloto,
-    pagamentos: pagamentos, fecharDia: fecharDia, reabrirDia: reabrirDia, efeitoFolga: efeitoFolga, resumoFolgas: resumoFolgas,
-    diasAbertos: diasAbertos, encerrarSemana: encerrarSemana
+    DIAS: DIAS, LIMITE: LIMITE, MONTAGEM: MONTAGEM, novaSemana: novaSemana, migrar: migrar,
+    pessoa: pessoa, ativos: ativos, resposta: resposta, destino: destino, porDestino: porDestino, ajustarDestinos: ajustarDestinos, quemVai: quemVai, diasDirigindo: diasDirigindo,
+    carrosNecessarios: carrosNecessarios, salvarResposta: salvarResposta, ajustarPessoas: ajustarPessoas, ajustarPontos: ajustarPontos, escolherPilotos: escolherPilotos,
+    doDia: doDia, carroDe: carroDe, carroDo: carroDo, ehAvulso: ehAvulso, emMontagem: emMontagem,
+    faltaMotorista: faltaMotorista, sugerir: sugerir, confirmarPiloto: confirmarPiloto, opcoesDeTroca: opcoesDeTroca, pedirTroca: pedirTroca,
+    responderTroca: responderTroca, cancelarTroca: cancelarTroca, fecharCarro: fecharCarro, reabrirCarro: reabrirCarro, mudar: mudar,
+    decidir: decidir, desistir: desistir, definirPiloto: definirPiloto, dispensar: dispensar, mover: mover,
+    tirarAvulso: tirarAvulso, definirPonto: definirPonto, distribuir: distribuir, pendentes: pendentes, publicar: publicar,
+    seguir: seguir, pagamentos: pagamentos, fecharDia: fecharDia, reabrirDia: reabrirDia, efeitoFolga: efeitoFolga,
+    resumoFolgas: resumoFolgas, diasAbertos: diasAbertos, encerrarSemana: encerrarSemana
   };
 })();
 </script>
@@ -455,51 +725,52 @@ var Acoes = (function () {
     return id;
   }
 
+  function mudanca(tipo) {
+    return function (e, id, a, quando, doResponsavel) {
+      if (tipo === 'trocar' && !a.p) throw new Error('Escolha o carro.');
+      Regras.mudar(e, { tipo: tipo, d: dia(a), id: id, para: a.p || null, nome: a.nome, destino: a.destino, fora: a.fora === true, meia: a.meia === true, quando: quando }, doResponsavel);
+    };
+  }
+
   /* Cada pessoa só mexe nas próprias respostas. */
   var PROPRIAS = {
     preencher: function (e, id, a, quando) {
       if (!Array.isArray(a.dias) || a.dias.length !== 5) throw new Error('Preenchimento inválido.');
-      Regras.salvarResposta(e, id, { dias: a.dias, quer: a.quer, ponto: a.ponto, salvoEm: quando });
+      Regras.salvarResposta(e, id, { dias: a.dias, quer: a.quer, ponto: a.ponto, modelo: a.modelo, salvoEm: quando });
     },
+    /* motorista */
     confirmar: function (e, id, a) { Regras.confirmarPiloto(e, id, dia(a)); },
-    validar: function (e, id, a) {
-      var c = e.semana.dias[dia(a)].carros.find(function (c) { return c.caronas.some(function (x) { return x.id === id; }); });
-      if (!c || c.piloto !== a.p) throw new Error('Seu carro mudou. Confira de novo antes de validar.');
-      Regras.validarCarona(e, id, a.d);
-    },
-    naodirijo: function (e, id, a) {
-      if (!Regras.resposta(e, id, dia(a)).vai) throw new Error('Você não vai neste dia.');
-      Regras.recusarDirecao(e, id, a.d);
-    },
-    naovou: function (e, id, a) { Regras.mudarPresenca(e, id, dia(a), false); },
-    vou: function (e, id, a) { Regras.mudarPresenca(e, id, dia(a), true); },
-    trocar: function (e, id, a) {
-      if (!Regras.resposta(e, id, dia(a)).vai) throw new Error('Você não vai neste dia.');
-      Regras.trocarCarro(e, id, a.d, a.p); Regras.validarCarona(e, id, a.d);
-    }
+    pedirtroca: function (e, id, a) { Regras.pedirTroca(e, id, dia(a), a.p, dia({ d: a.dp })); },
+    respondertroca: function (e, id, a) { Regras.responderTroca(e, id, a.n, a.aceita === true); },
+    cancelartroca: function (e, id, a) { Regras.cancelarTroca(e, id, a.n); },
+    fecharcarro: function (e, id, a) { Regras.fecharCarro(e, id, dia(a), a.ponto); },
+    reabrircarro: function (e, id, a) { Regras.reabrirCarro(e, id, dia(a)); },
+    tirarmeuavulso: function (e, id, a) { Regras.tirarAvulso(e, dia(a), a.id, id); },
+    /* trocar = escolher carro. A 5ª pessoa e tudo depois da semana fechada viram pedido ao responsável. */
+    naodirijo: mudanca('naodirijo'), naovou: mudanca('naovou'), vou: mudanca('vou'), trocar: mudanca('trocar'), avulso: mudanca('avulso'), destino: mudanca('destino'), fora: mudanca('fora'),
+    desistir: function (e, id, a) { Regras.desistir(e, id, a.n); }
   };
 
   var DO_RESPONSAVEL = {
     gerar: function (e) {
-      if (e.semana.etapa !== 'preenchimento') throw new Error('Os carros desta semana já foram sugeridos.');
+      if (e.semana.etapa !== 'preenchimento') throw new Error('Os motoristas desta semana já foram sugeridos.');
       Regras.sugerir(e);
     },
-    publicar: function (e) { Regras.publicar(e); },
     voltar: function (e) {
-      if (e.semana.etapa !== 'sugestao') throw new Error('Os carros já foram publicados.');
-      e.semana.etapa = 'preenchimento'; e.semana.dias = Regras.novaSemana('').dias;
+      if (e.semana.etapa !== 'motoristas') throw new Error('O preenchimento não pode mais ser reaberto.');
+      if (e.semana.dias.some(function (x) { return x.carros.some(function (c) { return c.confirmado; }); })) throw new Error('Um motorista já confirmou. Use os ajustes da tela Carros.');
+      e.semana.etapa = 'preenchimento'; e.semana.avulsos = []; e.semana.trocas = []; e.semana.dias = Regras.novaSemana('').dias;
     },
-    forcar: function (e) {
-      if (e.semana.etapa !== 'caronas') throw new Error('Esta etapa não pode ser adiantada.');
-      if (Regras.pendentes(e).semCarro.length) throw new Error('Ainda há pessoas sem carro.');
-      e.semana.etapa = 'andamento';
-    },
+    distribuir: function (e) { Regras.distribuir(e); },
+    publicar: function (e) { Regras.publicar(e); },
+    seguir: function (e) { Regras.seguir(e); },
+    decidir: function (e, id, a) { Regras.decidir(e, a.n, a.aceita === true); },
     piloto: function (e, id, a) { Regras.definirPiloto(e, dia(a), alguem(e, a.id), a.sai || null); },
-    mover: function (e, id, a) {
-      if (!Regras.resposta(e, a.id, dia(a)).vai) throw new Error('Essa pessoa não vai neste dia.');
-      Regras.trocarCarro(e, alguem(e, a.id), a.d, a.p);
-    },
-    refazer: function (e, id, a) { Regras.refazerDia(e, dia(a)); },
+    rateio: function (e, id, a, quando) { Regras.mudar(e, { tipo: 'fora', d: dia(a), id: alguem(e, a.id), fora: a.fora === true, quando: quando }, true); },
+    dispensar: function (e, id, a) { Regras.dispensar(e, dia(a), a.id); },
+    mover: function (e, id, a) { Regras.mover(e, dia(a), a.id, a.p); },
+    tiraravulso: function (e, id, a) { Regras.tirarAvulso(e, dia(a), a.id); },
+    ponto: function (e, id, a) { Regras.definirPonto(e, dia(a), a.id, a.ponto); },
     fechar: function (e, id, a) { Regras.fecharDia(e, dia(a), a.faltaram || []); },
     reabrir: function (e, id, a) { Regras.reabrirDia(e, dia(a)); },
     encerrar: function (e) { Regras.encerrarSemana(e); },
@@ -513,8 +784,13 @@ var Acoes = (function () {
     config: function (e, id, a) {
       if (!(a.valor > 0 && a.valor < 1e7) || a.valor % 1) throw new Error('Digite um valor válido para a viagem.');
       if ([2, 3, 4, 5].indexOf(a.maximo) < 0) throw new Error('Número de pessoas por carro inválido.');
+      [a.avulso, a.avulsoMeia].forEach(function (v) { if (v !== undefined && (!(v > 0 && v < 1e7) || v % 1)) throw new Error('Digite um valor válido para o avulso.'); });
       e.config.valor = a.valor; e.config.maximo = a.maximo;
+      if (a.avulso) e.config.avulso = a.avulso;
+      if (a.avulsoMeia) e.config.avulsoMeia = a.avulsoMeia;
       Regras.ajustarPontos(e, a.pontos.map(function (x) { return String(x).slice(0, 40); }));
+      if (a.destinos !== undefined) Regras.ajustarDestinos(e, a.destinos.map(function (x) { return String(x).slice(0, 30); }));
+      if (typeof a.foraConta === 'boolean') e.config.foraConta = a.foraConta;
       if (a.responsavel !== e.responsavel) {
         alguem(e, a.responsavel);
         if (e.acesso && !(e.acesso[a.responsavel] && e.acesso[a.responsavel].ok)) throw new Error('O novo responsável precisa ter o acesso aprovado antes.');
@@ -536,7 +812,7 @@ var Acoes = (function () {
   };
 
   /* Se os dados mudaram desde que a tela foi carregada, o responsável confere antes. */
-  var CONFERIR = ['gerar', 'publicar', 'voltar', 'forcar', 'fechar', 'encerrar', 'nova'];
+  var CONFERIR = ['gerar', 'publicar', 'voltar', 'seguir', 'fechar', 'encerrar', 'nova'];
 
   /* autor: quem está usando. por: em nome de quem (só o responsável pode). */
   function executar(e, autor, pedido, quando) {
@@ -544,7 +820,7 @@ var Acoes = (function () {
     alguem(e, autor);
     if (Object.prototype.hasOwnProperty.call(PROPRIAS, pedido.acao)) {
       if (por !== autor && !resp) throw new Error('Só o responsável pode preencher por outra pessoa.');
-      PROPRIAS[pedido.acao](e, alguem(e, por), a, quando);
+      PROPRIAS[pedido.acao](e, alguem(e, por), a, quando, resp);
     } else if (Object.prototype.hasOwnProperty.call(DO_RESPONSAVEL, pedido.acao)) {
       if (!resp) throw new Error('Só o responsável pode fazer isso.');
       if (CONFERIR.indexOf(pedido.acao) >= 0 && pedido.rev !== undefined && pedido.rev !== (e.rev || 0)) {
@@ -562,7 +838,7 @@ var Acoes = (function () {
 const R = Regras, CHAVE = 'carona-teste-v2', $ = i => document.getElementById(i);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const rs = c => (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-const ETAPAS = [['preenchimento', 'Preencher'], ['sugestao', 'Sugestão'], ['pilotos', 'Pilotos'], ['caronas', 'Caronas'], ['andamento', 'Fechar dias'], ['encerrada', 'Encerrada']];
+const ETAPAS = [['preenchimento', 'Preencher'], ['motoristas', 'Motoristas confirmam'], ['passageiros', 'Passageiros escolhem'], ['fechamento', 'Motoristas fecham'], ['andamento', 'Semana fechada'], ['encerrada', 'Encerrada']];
 const dt = (s, n = 0) => { const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d + n); };
 const iso = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(x => String(x).padStart(2, '0')).join('-');
 const dm = d => String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
@@ -577,18 +853,26 @@ const PLANILHA = [];
 const RESP = 'i12', PONTOS = ['Ibis', 'Assai', 'Posto BR', 'Vila Haro'];
 function exemplo() {
   const seg = proxima();
-  return { config: { valor: 13200, maximo: 4, pontos: PONTOS }, responsavel: RESP, pessoas: structuredClone(PLANILHA), ajustes: [], semana: R.novaSemana(iso(seg)) };
+  return { config: { valor: 13200, avulso: 7000, avulsoMeia: 4000, maximo: 4, pontos: PONTOS }, responsavel: RESP, pessoas: structuredClone(PLANILHA), ajustes: [], semana: R.novaSemana(iso(seg)) };
 }
 function respostaExemplo(i) {
   const v = ['01', '012', '13', '12', '023', '01', '123', '02', '13', '012', '1', '03', '12', '014', '123', '02'][i % 16];
   const dias = R.DIAS.map((_, d) => ({ vai: v.includes(d), dirige: v.includes(d) && (i + d) % 4 !== 3 }));
-  return { dias, quer: Math.min(dias.filter(x => x.dirige).length, i % 5 === 4 ? 2 : 1), salvoEm: 'exemplo' };
+  if (i % 6 === 5) return { modelo: 'hibrido', dias: dias.map(x => ({ ...x, dirige: false, avulso: x.vai })), quer: 0, salvoEm: 'exemplo' };
+  return { modelo: 'rodizio', dias, quer: Math.min(dias.filter(x => x.dirige).length, i % 5 === 4 ? 2 : 1), salvoEm: 'exemplo' };
+}
+
+const SEMANA = {};
+/* Semana de 04/01 como está na planilha do grupo: dias em que vai / dias em que dirige. */
+function porPlanilha(e) {
+  const l = SEMANA;
+  R.ativos(e).forEach(p => { const [v, dir, longe] = l[p.nome] || ['', '']; R.salvarResposta(e, p.id, { modelo: dir === undefined ? 'hibrido' : 'rodizio', quer: (dir || '').length, salvoEm: 'exemplo', dias: R.DIAS.map((_, d) => ({ vai: v.includes(d), dirige: !!dir && dir.includes(d), avulso: dir === undefined && v.includes(d), destino: longe && e.config.destinos[1] || e.config.destinos[0] })) }); });
 }
 
 /* ---------- "servidor": aqui entra a planilha do Google depois ---------- */
 let memoria = null, falha = false, fila = Promise.resolve();
 const banco = {
-  ler() { try { return JSON.parse(localStorage.getItem(CHAVE)) || memoria; } catch { return memoria; } },
+  ler() { let e = memoria; try { e = JSON.parse(localStorage.getItem(CHAVE)) || memoria; } catch {} return e && e.semana ? R.migrar(e) : e; },
   escrever(e) { memoria = e; try { localStorage.setItem(CHAVE, JSON.stringify(e)); } catch {} }
 };
 /* Uma gravação por vez: lê o estado atual, aplica, grava, relê e só então responde. */
@@ -636,24 +920,25 @@ async function enviar(acao, args, por) {
 }
 function sair(m) { sessao.por(''); eu = null; E = null; ui.rasc = {}; ui.edita = null; ui.msg = m ? ['erro', m] : null; }
 async function atualizar(manterMsg) {
-  if (!GOOGLE || !eu || (ui.ocupado && !manterMsg)) return;
+  if (!GOOGLE || !eu || sim || (ui.ocupado && !manterMsg)) return;
   try {
     const r = await chamar({ acao: 'estado' });
     if (r.sair) { sair(r.erro); return desenhar(); }
-    if (r.erro || !eu || (ui.ocupado && !manterMsg)) return;
+    if (r.erro || !eu || sim || (ui.ocupado && !manterMsg)) return;
     const mudou = JSON.stringify(r.estado) !== JSON.stringify(E); E = r.estado;
     const f = document.activeElement;
     if (mudou && !ui.edita && !sujo && !(f && f.matches('main input, main select, main textarea'))) desenhar();
   } catch {}
 }
 
-let E = null;
-if (!GOOGLE) { E = banco.ler(); if (!E || !E.semana) { E = exemplo(); banco.escrever(E); } }
+let E = null, sim = null; // sim: guarda o estado real enquanto o responsável testa a visão de integrante
+if (!GOOGLE) { E = banco.ler(); if (!E || !E.semana) { E = exemplo(); banco.escrever(E); } R.migrar(E); }
 
 /* ---------- estado da tela ---------- */
-let ui = { quem: RESP, aba: 'painel', rasc: {}, edita: null, apagar: false, msg: null, ajustar: null, faltaram: {}, ocupado: false, entrada: 'entrar' };
+const UI = () => ({ det: {}, mais: null, av: null, quem: RESP, aba: 'painel', rasc: {}, pontos: {}, edita: null, apagar: false, msg: null, ajustar: null, faltaram: {}, ocupado: false, entrada: 'entrar', confirma: null, print: false });
+let ui = UI();
 const nome = id => esc(R.pessoa(E, id).nome);
-const souResp = () => (GOOGLE ? eu : ui.quem) === E.responsavel;
+const souResp = () => (GOOGLE || sim ? eu : ui.quem) === E.responsavel;
 const lista = ids => ids.length < 2 ? ids.join('') : ids.slice(0, -1).join(', ') + ' e ' + ids.at(-1);
 const btn = (a, txt, x = {}, c = '') => `<button class="${c}" data-a="${a}" ${Object.entries(x).map(([k, v]) => `data-${k}="${esc(v)}"`).join(' ')} ${ui.ocupado ? 'disabled' : ''}>${txt}</button>`;
 
@@ -661,9 +946,10 @@ async function agir(acao, args, okMsg) {
   if (ui.ocupado) return false;
   ui.ocupado = true; ui.msg = ['sub', 'Salvando…']; desenhar();
   try {
-    if (GOOGLE) E = await enviar(acao, args, ui.quem === eu ? undefined : ui.quem);
+    if (sim) { const n = structuredClone(E), q = ui.quem; if (typeof acao === 'function') acao(n); else Acoes.executar(n, q, { acao, args }, hora()); E = n; }
+    else if (GOOGLE) E = await enviar(acao, args, ui.quem === eu ? undefined : ui.quem);
     else { const q = ui.quem, h = dm(new Date()) + ' às ' + hora(); E = await gravar(typeof acao === 'function' ? acao : e => Acoes.executar(e, q, { acao, args }, h)); }
-    ui.msg = ['ok', (okMsg || 'Salvo') + ' às ' + hora()]; return true; }
+    ui.mais = ui.av = null; ui.msg = ['ok', (okMsg || 'Salvo') + ' às ' + hora()]; return true; }
   catch (x) { ui.msg = ['erro', x.message]; return false; }
   finally { ui.ocupado = false; desenhar(); }
 }
@@ -672,7 +958,7 @@ const msg = () => `<span role="status" class="${ui.msg ? ui.msg[0] : ''}">${ui.m
 function rascunho() {
   if (ui.rasc[ui.quem]) return ui.rasc[ui.quem];
   const r = E.semana.respostas[ui.quem];
-  return { dias: R.DIAS.map((_, d) => r ? { ...r.dias[d] } : { vai: false, dirige: false }), quer: r ? r.quer : 0, ponto: R.pessoa(E, ui.quem).ponto };
+  return { modelo: r && r.modelo || 'rodizio', dias: R.DIAS.map((_, d) => r ? { ...r.dias[d] } : { vai: false, dirige: false, avulso: false }), quer: r ? r.quer : 0, ponto: R.pessoa(E, ui.quem).ponto };
 }
 function editar(f) {
   const r = structuredClone(rascunho()), antes = r.dias.filter(x => x.dirige).length; f(r);
@@ -680,169 +966,296 @@ function editar(f) {
   r.quer = Math.min(antes ? r.quer : Math.min(1, pode), pode);
   ui.rasc[ui.quem] = r; ui.msg = null; desenhar();
 }
-function efeito(n, saldo) {
-  if (!n) return 'Se viajar sem dirigir, você ganha 1 folga.';
+function efeito(n, saldo, hibrido) {
+  if (!n) return hibrido ? 'Sem dia pago, você ganha 1 folga se viajar.' : 'Se viajar sem dirigir, você ganha 1 folga.';
   if (n === 1) return 'Um dia cobre a sua semana. O saldo não muda.';
-  return `O primeiro dia cobre a semana, e os outros eliminam ${n - 1} folga${n > 2 ? 's' : ''}. Seu saldo iria de ${saldo} para ${saldo - n + 1}.`;
+  return `O primeiro dia cobre a semana, e ${n > 2 ? `os outros eliminam ${n - 1} folgas` : 'o outro elimina 1 folga'}. Seu saldo iria de ${saldo} para ${saldo - n + 1}.`;
 }
 
 const selPonto = (v, at) => `<select ${at}><option value="">A definir</option>${E.config.pontos.map(g => `<option ${g === v ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>`;
 const ponto = id => esc(R.pessoa(E, id).ponto || 'ponto a definir');
-const saida = id => R.pessoa(E, id).ponto ? ', saindo de ' + ponto(id) : '';
+
+const padrao = () => E.config.destinos[0], destino = (id, d) => R.destino(E, id, d), fora = (id, d) => destino(id, d) === padrao() ? '' : esc(destino(id, d));
+const selDestino = (v, at) => `<select ${at}>${E.config.destinos.map(x => `<option ${x === v ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>`;
+const curto = d => R.DIAS[d].slice(0, 3);
+/* Seção recolhida que continua aberta quando a tela é redesenhada. */
+const det = (id, titulo, corpo, aberta) => `<details data-det="${id}" ${ui.det[id] ?? aberta ? 'open' : ''}><summary>${titulo}</summary>${corpo}</details>`;
 
 /* ---------- telas ---------- */
 function telaPreencher() {
-  const r = rascunho(), p = R.pessoa(E, ui.quem), salvo = E.semana.respostas[ui.quem], mudou = !!ui.rasc[ui.quem];
-  const pode = r.dias.filter(x => x.dirige).length;
-  return `<h2>Em quais dias você vai?</h2><p class="sub">Nesta versão, cada dia inclui ida e volta.</p>
-  ${R.DIAS.map((n, d) => `<div class="linha dia"><h3>${n} <small>${data(d)}</small></h3>
-    <button data-a="vai" data-d="${d}" aria-pressed="${r.dias[d].vai}">${r.dias[d].vai ? 'Vou' : 'Não vou'}</button>
-    <button data-a="dirige" data-d="${d}" aria-pressed="${r.dias[d].dirige}" ${r.dias[d].vai ? '' : 'disabled'}>${r.dias[d].dirige ? 'Posso dirigir' : 'Não dirijo'}</button></div>`).join('')}
-  <div class="quer"><h3>Quantos dias você quer dirigir?</h3><div class="conta"><button data-a="menos" aria-label="Menos um dia" ${r.quer ? '' : 'disabled'}>−</button><b>${r.quer}</b><button data-a="mais" aria-label="Mais um dia" ${r.quer < pode ? '' : 'disabled'}>+</button></div>
-  <p style="margin:0">${pode ? efeito(r.quer, p.folgas) : 'Marque acima os dias em que pode dirigir.'}</p></div>
-  <label for="ponto">Ponto de partida</label>${selPonto(r.ponto, 'id="ponto"')}
-  <p class="sub">O app tenta colocar você em um carro que sai deste ponto.</p>
+  const r = rascunho(), p = R.pessoa(E, ui.quem), salvo = E.semana.respostas[ui.quem], mudou = !!ui.rasc[ui.quem], hib = r.modelo === 'hibrido';
+  const pode = r.dias.filter(x => x.dirige).length, pagos = r.dias.filter(x => x.vai && x.avulso).length, vou = r.dias.map((x, d) => x.vai ? d : -1).filter(d => d >= 0), dst = d => E.config.destinos.includes(r.dias[d].destino) ? r.dias[d].destino : padrao(), longe = vou.filter(d => dst(d) !== padrao());
+  const modelo = (v, n) => `<button data-a="modelo" data-v="${v}" aria-pressed="${hib === (v === 'hibrido')}">${n}</button>`;
+  return `<div class="seg" role="group" aria-label="Modelo da semana">${modelo('rodizio', 'Rodízio')}${modelo('hibrido', 'Híbrido')}</div>
+  <p class="sub">${hib ? `Não dirige. Cada dia pago como avulso (${rs(E.config.avulso)}) vale como um dia dirigido.` : 'Divide o custo do dia e pode dirigir.'}</p>
+  ${R.DIAS.map((n, d) => `<div class="linha dia"><h3>${curto(d)}<small>${data(d)}</small></h3>
+    <button data-a="vai" data-d="${d}" aria-pressed="${r.dias[d].vai}" aria-label="${n}: vou">Vou</button>
+    ${hib ? `<button data-a="pagaavulso" data-d="${d}" aria-pressed="${!!(r.dias[d].vai && r.dias[d].avulso)}" aria-label="${n}: pago avulso" ${r.dias[d].vai ? '' : 'disabled'}>Pago avulso</button>`
+      : `<button data-a="dirige" data-d="${d}" aria-pressed="${r.dias[d].dirige}" aria-label="${n}: posso dirigir" ${r.dias[d].vai ? '' : 'disabled'}>Posso dirigir</button>`}</div>`).join('')}
+  ${hib ? `<div class="campo"><p><b>${pagos} ${pagos === 1 ? 'dia' : 'dias'} de avulso.</b> ${efeito(pagos, p.folgas, true)}</p></div>` : pode ? `<div class="campo"><div><b>Dias que quero dirigir</b><p>${efeito(r.quer, p.folgas)}</p></div><div class="conta"><button data-a="menos" aria-label="Menos um dia" ${r.quer ? '' : 'disabled'}>−</button><b>${r.quer}</b><button data-a="mais" aria-label="Mais um dia" ${r.quer < pode ? '' : 'disabled'}>+</button></div></div>` : ''}
+  <div class="campo"><label for="ponto">Ponto de partida</label>${selPonto(r.ponto, 'id="ponto"')}</div>
+  ${E.config.destinos.length > 1 && vou.length ? `<div class="linha" style="padding:0">${det('destino', `Destino: ${longe.length ? longe.map(d => `${curto(d)} em ${esc(dst(d))}`).join(', ') : esc(padrao())}`, vou.map(d => `<div class="campo"><label for="ds${d}">${R.DIAS[d]}</label>${selDestino(dst(d), `id="ds${d}" data-s="dest" data-d="${d}"`)}</div>`).join(''))}</div>` : ''}
   <div class="barra">${btn('salvar', ui.msg && ui.msg[0] === 'erro' ? 'Tentar de novo' : 'Salvar', {}, 'p')}${ui.msg ? msg() : mudou ? '<span class="erro" role="status">Mudanças não salvas</span>' : salvo ? `<span class="ok">Salvo${salvo.salvoEm && salvo.salvoEm !== 'exemplo' ? ' em ' + esc(salvo.salvoEm) : ''}</span>` : '<span class="sub">Você ainda não preencheu</span>'}</div>`;
 }
+const noCarro = c => c.caronas.length + 1, cheio = c => c.fora || noCarro(c) >= R.LIMITE, quinta = c => !cheio(c) && noCarro(c) >= E.config.maximo;
+const opcoes = (l, t) => `<option value="">${t}</option>` + l.map(i => `<option value="${i}">${nome(i)}</option>`).join('');
+const TIPOS = { fora: m => m.fora ? 'quer ficar fora do rateio' : 'quer entrar no rateio', naovou: m => 'não vai', vou: m => 'vai' + (m.para ? ', no carro de ' + nome(m.para) : ''), naodirijo: m => 'vai, mas não dirige', destino: m => 'vai para ' + esc(m.destino), trocar: m => 'quer ir no carro de ' + nome(m.para), avulso: m => `inclui o avulso ${esc(m.nome)}${m.meia ? ' (meia viagem)' : ''}${m.para ? ' no carro de ' + nome(m.para) : ''}` };
+const frase = m => `${R.DIAS[m.d]}: ${nome(m.id)} ${TIPOS[m.tipo](m)}${m.quinta ? ', como 5ª pessoa' : ''}`;
+const SITUACAO = { pendente: 'Esperando o responsável', aprovada: 'Aprovada', recusada: 'Não aprovada', cancelada: 'Cancelada' };
+/* Cada dia é uma linha. Só o que pede resposta aparece aberto; o resto fica no botão Mudar. */
+const cab = (d, estado, acao = '') => `<div class="cab"><h3>${curto(d)} <small>${data(d)}</small></h3><span>${estado}</span>${acao}</div>`;
+const mudarBtn = d => `<button class="mini" data-a="abrirdia" data-d="${d}" aria-expanded="${ui.mais === d}" aria-label="Mudar ${R.DIAS[d].toLowerCase()}">Mudar</button>`;
+const checkRateio = (c, d) => `<label class="check"><input type="checkbox" data-s="rateio" data-d="${d}" data-id="${c.piloto}" ${c.fora ? '' : 'checked'} ${ui.ocupado ? 'disabled' : ''}><span>${c.piloto === ui.quem ? 'Meu carro' : 'Carro de ' + nome(c.piloto)} entra no rateio<small style="display:block">${c.fora ? 'Fora: banca a própria viagem, sem receber nem pagar.' : 'Desmarque se banca a própria viagem.'}</small></span></label>`;
+function extra(d, meu, mais = '') {
+  if (ui.mais !== d) return '';
+  const c = meu && R.carroDo(E.semana.dias[d], ui.quem), rateio = c && !c.caronas.length && !(etapa() === 'fechamento' && !c.fechado) ? checkRateio(c, d) : '';
+  const aviso = R.emMontagem(E) || souResp() ? '' : '<p class="sub">O responsável precisa aprovar.</p>';
+  return `<div class="extra">${aviso}${mais}<div class="acoes">${meu ? btn('naodirijo', 'Vou, mas não dirijo', { d }) : ''}${btn('naovou', 'Não vou', { d })}</div>
+  ${E.config.destinos.length > 1 ? `<div class="acoes" style="align-items:center"><label for="md${d}">Destino</label>${selDestino(destino(ui.quem, d), `id="md${d}" data-s="mudadest" data-d="${d}"`)}</div>` : ''}${rateio}</div>`;
+}
+function formAvulso(d, c) {
+  if (c.fora) return ''; if (cheio(c)) return '<p class="sub">Seu carro está cheio.</p>';
+  const direto = souResp() || (etapa() === 'fechamento' && !quinta(c));
+  if (ui.av !== d) return etapa() === 'fechamento' ? '' : `<div class="acoes"><button class="mini" data-a="abriravulso" data-d="${d}">Incluir avulso</button></div>`;
+  return `<div class="extra"><p class="sub">Paga ${rs(E.config.avulso)} ida e volta ou ${rs(E.config.avulsoMeia)} meia viagem.${direto ? '' : quinta(c) ? ' Será a 5ª pessoa, e o responsável precisa aprovar.' : ' O responsável precisa aprovar.'}</p>
+  <input id="av${d}" maxlength="40" placeholder="Nome do avulso" aria-label="Nome do avulso"><label class="check"><input type="checkbox" id="am${d}">Meia viagem (só ida ou só volta)</label><div class="acoes">${btn('avulso', direto ? 'Incluir' : 'Pedir aprovação', { d, p: c.piloto }, 'p')}<button data-a="abriravulso" data-d="${d}">Cancelar</button></div></div>`;
+}
+const pedidos = (id, d) => E.semana.mudancas.filter(m => m.id === id && m.d === d && m.situacao !== 'cancelada').filter((m, i) => !i || m.situacao === 'pendente').map(m => `<div class="aviso">Pedido: ${TIPOS[m.tipo](m)}${m.quinta ? ', como 5ª pessoa' : ''}. <b>${SITUACAO[m.situacao]}</b>${m.situacao === 'pendente' ? ` ${btn('desistir', 'Cancelar pedido', { n: m.n }, 'mini')}` : ''}</div>`).join('');
+const marca = (id, d) => R.ehAvulso(E, id) ? (R.pessoa(E, id).meia ? ' (avulso, meia)' : ' (avulso)') : R.resposta(E, id, d).avulso ? ' (paga avulso)' : '';
+const gente = (c, d) => lista(c.caronas.map(x => nome(x.id) + marca(x.id, d)));
+function diaMotorista(c, dia, d) {
+  const et = etapa(), id = ui.quem, f = fora(id, d), para = f ? ` <small>${f}</small>` : '', leva = c.caronas.length ? `<p>Leva ${gente(c, d)}.</p>` : '';
+  const ok = btn('confirmar', 'Ok, eu dirijo', { d }, 'p');
+  if (et === 'motoristas') {
+    const ped = E.semana.trocas.find(t => t.de === id && t.d === d), espera = ped && !ped.recusada;
+    const recebidos = E.semana.trocas.filter(t => t.para === id && t.dp === d && !t.recusada).map(t => `<div class="aviso"><b>${nome(t.de)}</b> quer trocar: você dirige na ${R.DIAS[t.d].toLowerCase()} e ${nome(t.de)} na ${R.DIAS[d].toLowerCase()}.<div class="acoes">${btn('aceitartroca', 'Aceitar troca', { n: t.n }, 'p')}${btn('negartroca', 'Não dá', { n: t.n })}</div></div>`).join('');
+    const op = R.opcoesDeTroca(E, id, d).filter(o => !(ped && ped.para === o.para && ped.dp === o.dp));
+    const sel = op.length ? `<select data-s="trocadia" data-d="${d}" aria-label="Trocar de dia com outro motorista"><option value="">Trocar de dia com</option>${op.map(o => `<option value="${o.para}|${o.dp}">${nome(o.para)}, na ${R.DIAS[o.dp].toLowerCase()}</option>`).join('')}</select>` : '';
+    if (espera) return cab(d, 'Troca pedida', mudarBtn(d)) + `<p>Falta ${nome(ped.para)} responder se dirige neste dia, e você na ${R.DIAS[ped.dp].toLowerCase()}. ${btn('cancelartroca', 'Cancelar pedido', { n: ped.n }, 'mini')}</p>${recebidos}${extra(d, true)}`;
+    if (c.confirmado) return cab(d, `<span class="ok">Você dirige</span>${para}`, mudarBtn(d)) + recebidos + extra(d, true, sel && `<div class="acoes">${sel}</div>`);
+    return cab(d, `<b>O app sugeriu você</b>${para}`, mudarBtn(d)) + (ped ? `<p class="erro">${nome(ped.para)} não pode trocar com você.</p>` : '') + `<div class="acoes">${ok}${sel}</div>${recebidos}${extra(d, true)}`;
+  }
+  if (!c.confirmado) return cab(d, `<b>O app sugeriu você</b>${para}`, mudarBtn(d)) + `<div class="acoes">${ok}</div>${leva}${extra(d, true)}`;
+  if (et === 'passageiros') return cab(d, `<span class="ok">Você dirige</span>${para}`, mudarBtn(d)) + leva + extra(d, true);
+  if (c.fechado) return cab(d, `<span class="ok">Carro fechado</span>${para}`, btn('reabrircarro', 'Reabrir', { d }, 'mini')) + `<p>Saída: <b>${esc(c.ponto)}</b>. ${c.fora ? 'Fora do rateio.' : c.caronas.length ? `Leva ${gente(c, d)}.` : 'Sem passageiros.'}</p>${pedidos(id, d)}`;
+  const avs = c.caronas.filter(x => R.ehAvulso(E, x.id));
+  return cab(d, `<b>Feche seu carro</b>${para}`, mudarBtn(d)) + `<p>${c.caronas.length ? `Leva ${gente(c, d)}.` : 'Sem passageiros.'} ${avs.map(x => btn('tirarmeuavulso', 'Tirar ' + nome(x.id), { d, id: x.id }, 'mini')).join(' ')}</p>${pedidos(id, d)}
+  <div class="campo" style="border:0"><label for="pt${d}">Ponto de partida</label><select id="pt${d}">${['', ...E.config.pontos].map(x => `<option value="${esc(x)}" ${x === (ui.pontos[d] ?? c.ponto) ? 'selected' : ''}>${esc(x) || 'Escolha'}</option>`).join('')}</select></div>${c.caronas.length ? '' : checkRateio(c, d)}
+  ${formAvulso(d, c)}${ui.av === d ? '' : `${cheio(c) ? '' : `<p><b>${avs.length ? 'Mais algum avulso?' : 'Vai levar algum avulso?'}</b></p>`}<div class="acoes">${cheio(c) ? '' : `<button data-a="abriravulso" data-d="${d}">Sim, incluir</button>`}${btn('fecharcarro', cheio(c) ? 'Fechar carro' : 'Não, fechar carro', { d }, 'p')}</div>`}${extra(d, true)}`;
+}
+function diaPassageiro(carro, dia, d) {
+  const id = ui.quem, f = fora(id, d), para = f ? ` <small>${f}</small>` : '';
+  if (etapa() === 'motoristas') return cab(d, `Você vai${para}`, mudarBtn(d)) + extra(d, false);
+  const pend = E.semana.mudancas.find(m => m.id === id && m.d === d && m.tipo === 'trocar' && m.situacao === 'pendente'), carros = dia.carros.filter(c => destino(c.piloto, d) === destino(id, d)), outros = carros.filter(c => c !== carro);
+  const escolha = outros.map(c => { const v = E.config.maximo - noCarro(c);
+    return `<div class="pag"><span><b>${nome(c.piloto)}</b> <small>${c.ponto ? esc(c.ponto) : 'ponto a definir'}${c.caronas.length ? '<br>com ' + lista(c.caronas.map(x => nome(x.id))) : ''}</small></span>${c.fora ? '<small>Vai sem passageiros</small>' : c.fechado ? '<small>Carro fechado</small>' : cheio(c) ? '<small>Sem vaga</small>' : pend && pend.para === c.piloto ? '<small>Pedido enviado</small>' : quinta(c) ? btn('escolher', souResp() ? 'Ir como 5ª pessoa' : 'Pedir 5ª vaga', { d, p: c.piloto }) : btn('escolher', `Ir neste <small>${v} vaga${v > 1 ? 's' : ''}</small>`, { d, p: c.piloto }, carro ? '' : 'p')}</div>`; }).join('');
+  if (carro) return cab(d, `<span class="ok">Com ${nome(carro.piloto)}</span>${para}`, mudarBtn(d)) + pedidos(id, d) + extra(d, false, escolha);
+  return cab(d, `<b>Escolha o carro</b>${para}`, mudarBtn(d)) + pedidos(id, d) + (carros.length ? escolha : `<p class="erro">Falta motorista${f ? ' para ' + f : ''}. O responsável já vê isso.</p>`) + extra(d, false);
+}
+const GUIA = { motoristas: ['Motoristas confirmam os dias', 'Passageiros escolhem o carro na próxima etapa.'], passageiros: ['Passageiros escolhem o carro', 'A 5ª vaga depende do responsável.'], fechamento: ['Motoristas fecham os carros', ''], andamento: ['Sua semana', ''], encerrada: ['Semana encerrada', ''] };
 function telaMeusDias() {
   const id = ui.quem, et = etapa();
   if (E.semana.primeira) return '<h2>Nenhuma semana aberta</h2><p>O responsável avisa no grupo quando abrir o preenchimento.</p>';
-  if (et === 'sugestao') return `<h2>Preenchimento encerrado</h2><p>O responsável está revisando os carros. Suas confirmações aparecem aqui assim que ele publicar.</p>`;
   const itens = E.semana.dias.map((dia, d) => {
-    const cab = `<h3>${R.DIAS[d]} <small>${data(d)}</small></h3>`;
+    const bloco = x => `<div class="linha">${x}</div>`;
     if (dia.fechado) {
-      const t = dia.relatorio.transferencias.filter(x => x.de === id || x.para === id);
-      const foi = dia.relatorio.foram.some(c => c.piloto === id || c.caronas.includes(id));
-      return `<div class="linha">${cab}<p>${foi ? 'Dia fechado.' : 'Dia fechado. Você não foi.'}</p>${t.map(pagamento).join('')}</div>`;
+      const t = dia.relatorio.transferencias.filter(x => x.de === id || x.para === id), foi = dia.relatorio.foram.some(c => c.piloto === id || c.caronas.includes(id));
+      return bloco(cab(d, foi ? 'Dia fechado' : '<span class="sub">Você não foi</span>') + t.map(pagamento).join(''));
     }
-    const meu = dia.carros.find(c => c.piloto === id), carro = dia.carros.find(c => c.caronas.some(x => x.id === id));
-    if (meu) return `<div class="linha">${cab}<p><b>Você dirige.</b> ${meu.caronas.length ? 'Leva ' + lista(meu.caronas.map(x => nome(x.id))) + '.' : 'Ninguém no carro por enquanto.'} ${meu.confirmado ? '<span class="ok">Confirmado</span>' : ''}</p>
-      <div class="acoes">${meu.confirmado ? '' : btn('confirmar', 'Confirmo que dirijo', { d }, 'p')}${btn('naodirijo', 'Vou, mas não dirijo', { d })}${btn('naovou', 'Não vou', { d })}</div></div>`;
-    if (carro) {
-      const eu = carro.caronas.find(x => x.id === id), outros = dia.carros.filter(c => c !== carro && c.caronas.length + 1 < E.config.maximo);
-      return `<div class="linha">${cab}<p>Você vai com <b>${nome(carro.piloto)}</b>${saida(carro.piloto)}${carro.confirmado ? '' : ', que ainda não confirmou'}. ${eu.validado ? '<span class="ok">Validado</span>' : ''}</p>
-      ${et === 'pilotos' ? '<p class="sub">Você valida o carro depois que todos os pilotos confirmarem.</p>' : ''}
-      <div class="acoes">${et !== 'pilotos' && !eu.validado ? btn('validar', 'Está certo', { d, p: carro.piloto }, 'p') : ''}${et === 'pilotos' ? '' : outros.map(c => btn('trocar', 'Ir com ' + nome(c.piloto), { d, p: c.piloto })).join('')}${btn('naovou', 'Não vou', { d })}</div></div>`;
-    }
-    if (dia.semCarro.includes(id)) return `<div class="linha">${cab}<p class="erro">Você está sem carro. O responsável já foi avisado no painel.</p><div class="acoes">${btn('naovou', 'Não vou', { d })}</div></div>`;
-    return `<div class="linha">${cab}<p class="sub">Você não vai.</p>${et === 'encerrada' ? '' : `<div class="acoes">${btn('vou', 'Mudei de ideia, vou', { d })}</div>`}</div>`;
+    const carro = R.carroDe(dia, id), meu = carro && carro.piloto === id, vai = R.resposta(E, id, d).vai, pend = E.semana.mudancas.some(m => m.id === id && m.d === d && m.situacao === 'pendente'), f = fora(id, d), para = f ? ` <small>${f}</small>` : '';
+    if (!vai) return bloco(cab(d, '<span class="sub">Você não vai</span>', et === 'encerrada' || pend ? '' : btn('vou', 'Agora eu vou', { d }, 'mini')) + (R.emMontagem(E) ? '' : pedidos(id, d)));
+    if (R.emMontagem(E)) return bloco(meu ? diaMotorista(carro, dia, d) : diaPassageiro(carro, dia, d));
+    const saida = carro ? `<p>Saída: <b>${esc(carro.ponto) || 'a definir'}</b>.${meu ? (carro.caronas.length ? ` Leva ${gente(carro, d)}.` : carro.fora ? ' Fora do rateio.' : ' Sem passageiros.') : ''}</p>` : '';
+    const lugar = dia.carros.filter(c => c !== carro && !cheio(c) && destino(c.piloto, d) === destino(id, d)).map(c => c.piloto);
+    return bloco(cab(d, (meu ? '<b>Você dirige</b>' : carro ? `Com <b>${nome(carro.piloto)}</b>` : '<span class="erro">Sem carro</span>') + para, et === 'encerrada' || pend ? '' : mudarBtn(d)) + saida
+      + (et === 'encerrada' ? '' : pedidos(id, d) + (pend ? '' : extra(d, meu, (!meu && lugar.length ? `<select data-s="trocar" data-d="${d}" aria-label="Trocar de carro">${opcoes(lugar, 'Trocar para o carro de')}</select>` : '') + (carro && !cheio(carro) ? formAvulso(d, carro) : '')))));
   });
-  const t = { pilotos: 'Pilotos, confirmem seus dias', caronas: 'Confira seu carro em cada dia', andamento: 'Sua semana', encerrada: 'Semana encerrada' }[et];
-  return `<h2>${t}</h2>${ui.msg ? `<p>${msg()}</p>` : ''}${itens.join('')}`;
+  const [t, sub] = GUIA[et];
+  return `<h2>${t}</h2>${ui.msg ? `<p>${msg()}</p>` : sub ? `<p class="sub">${sub}</p>` : ''}${itens.join('')}`;
 }
-const pagamento = t => `<div class="pag"><span>${nome(t.de)} paga a ${nome(t.para)}${t.acerto ? ' <small>acerto entre pilotos</small>' : ''}</span><b>${rs(t.valor)}</b></div>`;
+const pagamento = t => `<div class="pag"><span>${nome(t.de)} paga a ${nome(t.para)}${t.acerto ? ' <small>acerto entre motoristas</small>' : ''}</span><b>${rs(t.valor)}</b></div>`;
 
 function blocoDia(dia, d) {
-  const ids = R.quemVai(E, d), aj = ui.ajustar === d && !dia.fechado, n = ids.length;
-  if (!n) return `<h2>${R.DIAS[d]} <small>${data(d)}</small></h2><p class="sub">Ninguém vai neste dia.</p>`;
-  const sobra = dia.carros.length > R.carrosNecessarios(E, n);
-  const naoPilotos = ids.filter(i => !dia.carros.some(c => c.piloto === i));
-  const opc = (l, t) => `<option value="">${t}</option>` + l.map(i => `<option value="${i}">${nome(i)}</option>`).join('');
-  return `<h2>${R.DIAS[d]} <small>${data(d)} · ${n} pessoa${n > 1 ? 's' : ''}</small></h2>
-  <div class="carros">${dia.carros.map((c, i) => `<div class="carro c${i % 4}"><div>${nome(c.piloto)} dirige</div><ul>
-    <li><span class="sub">${R.pessoa(E, c.piloto).ponto ? 'Sai de ' + ponto(c.piloto) : 'Ponto a definir'} · ${R.pessoa(E, c.piloto).folgas} folgas</span>${etapa() === 'sugestao' ? '' : c.confirmado || dia.fechado ? '<small class="ok">Confirmado</small>' : '<small>Falta confirmar</small>'}
-    ${aj ? `<select data-s="piloto" data-d="${d}" data-sai="${c.piloto}" aria-label="Trocar piloto">${opc(naoPilotos, 'Trocar piloto')}</select>` : ''}</li>
-    ${c.caronas.map(x => `<li><span>${nome(x.id)} <small>${ponto(x.id)}</small></span>${x.validado || dia.fechado ? '<small class="ok">Validado</small>' : ''}
-    ${aj && dia.carros.length > 1 ? `<select data-s="mover" data-d="${d}" data-id="${x.id}" aria-label="Mover ${nome(x.id)}">${opc(dia.carros.filter(y => y !== c && y.caronas.length + 1 < E.config.maximo).map(y => y.piloto), 'Mover para o carro de')}</select>` : ''}</li>`).join('')}</ul></div>`).join('')}</div>
-  ${dia.semCarro.length ? `<div class="aviso"><b>Falta piloto.</b> Sem carro: ${lista(dia.semCarro.map(nome))}.${souResp() ? `<select data-s="piloto" data-d="${d}" aria-label="Escolher mais um piloto">${opc(naoPilotos, 'Escolher mais um piloto')}</select>` : ''}</div>` : ''}
-  ${!dia.fechado && dia.carros.some(c => !c.caronas.length) ? '<div class="aviso">Há um piloto sozinho no carro. O grupo ainda vai definir a regra desse caso. Por enquanto, o carro entra na divisão.</div>' : ''}
-  ${souResp() && !dia.fechado && etapa() !== 'encerrada' ? `<div class="acoes">${btn('ajustar', aj ? 'Terminar ajustes' : 'Ajustar este dia', { d })}${sobra ? btn('refazer', 'Usar um carro a menos', { d }) : ''}</div>` : ''}`;
+  const ids = R.doDia(E, d), aj = ui.ajustar === d && !dia.fechado, n = ids.length, mont = R.emMontagem(E);
+  if (!n) return `<div class="linha">${cab(d, '<span class="sub">Ninguém vai</span>')}</div>`;
+  const poucos = R.porDestino(E, d).filter(g => g.ids.length > g.carros.length * R.LIMITE).map(g => esc(g.destino)), vao = R.quemVai(E, d), naoPilotos = vao.filter(i => !R.carroDo(dia, i)), semC = etapa() === 'motoristas' ? [] : dia.semCarro;
+  const est = c => dia.fechado || !mont ? '' : c.fechado ? 'fechado' : c.confirmado ? 'confirmado' : 'falta confirmar', cabe = (i, c) => !cheio(c) && destino(i, d) === destino(c.piloto, d);
+  const linha1 = c => `<b>${nome(c.piloto)}</b>${c.ponto ? ' · ' + esc(c.ponto) : ''}${fora(c.piloto, d) ? ` · <b>${fora(c.piloto, d)}</b>` : ''}${c.fora ? ' · fora do rateio' : ''}${est(c) ? ` · ${est(c)}` : ''}`;
+  return `<div class="linha">${cab(d, `<small>${n} pessoa${n > 1 ? 's' : ''}, ${dia.carros.length} carro${dia.carros.length === 1 ? '' : 's'}</small>`, souResp() && !dia.fechado && etapa() !== 'encerrada' ? `<button class="mini" data-a="ajustar" data-d="${d}" aria-expanded="${aj}" aria-label="${aj ? 'Terminar ajustes' : 'Ajustar'} ${R.DIAS[d].toLowerCase()}">${aj ? 'Pronto' : 'Ajustar'}</button>` : '')}
+  ${!aj ? `<div class="l">${dia.carros.map((c, i) => `<div class="p${i % 4}">${linha1(c)}${c.caronas.length ? '<br>' + gente(c, d) : etapa() === 'motoristas' ? '' : '<br>Sem passageiros'}</div>`).join('')}</div>` : `<div class="carros">${dia.carros.map((c, i) => `<div class="carro c${i % 4}"><div>${linha1(c)}</div><ul>
+    <li><select data-s="piloto" data-d="${d}" data-sai="${c.piloto}" aria-label="Trocar motorista">${opcoes(naoPilotos.filter(x => destino(x, d) === destino(c.piloto, d)), 'Trocar motorista')}</select><select data-s="ponto" data-d="${d}" data-id="${c.piloto}" aria-label="Ponto de partida"><option value="">Mudar ponto de partida</option>${E.config.pontos.map(x => `<option>${esc(x)}</option>`).join('')}</select>${btn('dispensar', 'Tirar este carro', { d, id: c.piloto }, 'mini')}${c.caronas.length ? '' : checkRateio(c, d)}</li>
+    ${c.caronas.map(x => { const para = dia.carros.filter(y => y !== c && cabe(x.id, y)).map(y => y.piloto); return `<li><span>${nome(x.id)} <small>${rotulo(x.id, d)}</small></span>${para.length ? `<select data-s="mover" data-d="${d}" data-id="${x.id}" aria-label="Mover ${nome(x.id)}">${opcoes(para, 'Mover para o carro de')}</select>` : ''}${R.ehAvulso(E, x.id) ? btn('tiraravulso', 'Tirar avulso', { d, id: x.id }, 'mini') : ''}</li>`; }).join('')}</ul></div>`).join('')}</div>`}
+  ${semC.length || poucos.length ? `<div class="aviso">${poucos.length ? `<b>Falta motorista para ${lista(poucos)}.</b> ` : ''}${semC.length ? `Sem carro: ${lista(semC.map(nome))}.` : ''}${souResp() && !dia.fechado ? `<div class="acoes"><select data-s="piloto" data-d="${d}" aria-label="Escolher mais um motorista">${opcoes(naoPilotos, 'Escolher mais um motorista')}</select></div>${semC.map(i => { const l = dia.carros.filter(y => cabe(i, y)).map(y => y.piloto); return l.length ? `<div class="acoes"><select data-s="mover" data-d="${d}" data-id="${i}" aria-label="Carro para ${nome(i)}">${opcoes(l, 'Colocar ' + nome(i) + ' no carro de')}</select></div>` : ''; }).join('')}` : ''}</div>` : ''}
+  ${etapa() === 'motoristas' && dia.semCarro.length ? `<p class="sub">Também vão: ${lista(dia.semCarro.map(i => nome(i) + (fora(i, d) ? ` (${fora(i, d)})` : '')))}.</p>` : ''}</div>`;
 }
+const rotulo = (id, d) => R.ehAvulso(E, id) ? (R.pessoa(E, id).meia ? 'Avulso, meia viagem' : 'Avulso') : R.resposta(E, id, d).avulso ? 'Híbrido, paga avulso' : ponto(id);
 function telaCarros() {
   const et = etapa();
-  if (et === 'preenchimento') return `<h2>Quem vai em cada dia</h2><p class="sub">Os carros aparecem depois que o grupo terminar de preencher.</p>${R.DIAS.map((n, d) => { const v = R.quemVai(E, d); return `<div class="linha"><h3>${n} <small>${data(d)} · ${v.length}</small></h3><p style="margin-bottom:0">${lista(v.map(nome)) || 'Ninguém marcou ainda'}</p></div>`; }).join('')}`;
+  if (et === 'preenchimento') return `<h2>Quem vai em cada dia</h2>${R.DIAS.map((n, d) => { const v = R.quemVai(E, d); return `<div class="linha">${cab(d, v.length ? `<small>${v.length} pessoa${v.length > 1 ? 's' : ''}</small>` : '<span class="sub">Ninguém marcou ainda</span>')}${v.length ? `<p>${lista(v.map(i => nome(i) + (fora(i, d) ? ` (${fora(i, d)})` : '')))}</p>` : ''}</div>`; }).join('')}`;
   if (E.semana.primeira) return '<h2>Nenhuma semana aberta</h2>';
-  if (et === 'sugestao' && !souResp()) return '<h2>Carros em revisão</h2><p>O responsável está conferindo a sugestão do app.</p>';
   return (ui.msg ? `<p style="margin-top:14px">${msg()}</p>` : '') + E.semana.dias.map(blocoDia).join('');
+}
+/* Semana inteira em uma tela, para o print do WhatsApp. */
+function telaPrint() {
+  return `<div class="print"><h2>Carona Brad - Sorocaba<small>Semana de ${data(0)} a ${data(4)}</small></h2>${E.semana.dias.map((dia, d) => `<section><b>${R.DIAS[d].slice(0, 3)}<small>${data(d)}</small></b><div class="l">${dia.carros.map((c, i) => `<div class="p${i % 4}"><b>${nome(c.piloto)}</b>${c.ponto ? ' · sai de ' + esc(c.ponto) : ''}${fora(c.piloto, d) ? ` · vai para <b>${fora(c.piloto, d)}</b>` : ''}<br>${c.caronas.map(x => nome(x.id) + (R.ehAvulso(E, x.id) ? ' (avulso)' : '')).join(', ') || 'Sem passageiros'}</div>`).join('') || '<span class="sub">Sem carona</span>'}${dia.semCarro.length ? `<span class="erro">Sem carro: ${dia.semCarro.map(nome).join(', ')}</span>` : ''}</div></section>`).join('')}
+  <div class="acoes" style="margin-top:18px"><button data-a="fecharprint">Voltar</button></div></div>`;
 }
 function telaFolgas() {
   const enc = E.semana.folgas;
   if (ui.edita && souResp()) return telaIntegrantes();
-  return `<h2>Quem tem mais folgas dirige primeiro</h2><p class="sub">Viajar sem dirigir soma 1. Dirigir um dia não muda o saldo, e cada dia a mais tira 1.</p>
+  return `<h2>Quem tem mais folgas dirige primeiro</h2>${det('regra', 'Como o saldo muda', '<p class="sub">Viajar na semana sem dirigir soma 1. Um dia dirigindo, ou pago como avulso no modelo híbrido, mantém o saldo. Cada dia a mais tira 1.</p>')}
   <table><thead><tr><th>Pessoa</th><th>Ponto</th><th class="n">Folgas</th>${enc ? '<th class="n">Na semana</th>' : ''}</tr></thead><tbody>${[...R.ativos(E)].sort((a, b) => b.folgas - a.folgas).map(p => { const x = enc && enc.find(y => y.id === p.id).efeito; return `<tr class="${p.id === ui.quem ? 'eu' : ''}"><td>${esc(p.nome)}</td><td>${esc(p.ponto) || '<span class="sub">A definir</span>'}</td><td class="n"><b>${p.folgas}</b></td>${enc ? `<td class="n">${x > 0 ? '+' + x : x < 0 ? '−' + -x : '0'}</td>` : ''}</tr>`; }).join('')}</tbody></table>
   ${souResp() ? `<div class="acoes"><button class="p" data-a="integrantes">Ajustar folgas e integrantes</button></div>${ui.msg ? msg() : ''}` : ''}
-  ${(E.ajustes || []).length ? `<h2>Ajustes do responsável</h2>${E.ajustes.slice(0, 20).map(a => `<div class="pag"><span>${nome(a.id)} <small>${esc(a.quando)}</small></span><b>${a.de} → ${a.para}</b></div>`).join('')}` : ''}`;
+  ${(E.ajustes || []).length ? det('ajustes', 'Ajustes do responsável', E.ajustes.slice(0, 20).map(a => `<div class="pag"><span>${nome(a.id)} <small>${esc(a.quando)}</small></span><b>${a.de} → ${a.para}</b></div>`).join('')) : ''}`;
 }
 function telaIntegrantes() {
-  return `<h2>Folgas e integrantes</h2><p class="sub">Cada mudança de folgas fica registrada na tela Folgas.</p>
+  return `<h2>Folgas e integrantes</h2><p class="sub">Nome, ponto de partida, folgas e se participa.</p>
   ${ui.edita.map((p, i) => `<fieldset class="pessoa"><legend class="so">${esc(p.nome) || 'Novo integrante'}</legend>
-    <label>Nome<input id="n${i}" data-e="nome" data-i="${i}" value="${esc(p.nome)}"></label>
-    <label>Folgas<input id="f${i}" data-e="folgas" data-i="${i}" value="${esc(p.folgas)}" autocomplete="off"></label>
-    <label>Ponto de partida${selPonto(p.ponto, `id="p${i}" data-e="ponto" data-i="${i}"`)}</label>
-    <label class="check"><input type="checkbox" id="a${i}" data-e="ativo" data-i="${i}" ${p.ativo === false ? '' : 'checked'}>Participa</label></fieldset>`).join('')}
+    <input id="n${i}" data-e="nome" data-i="${i}" value="${esc(p.nome)}" aria-label="Nome">${selPonto(p.ponto, `id="p${i}" data-e="ponto" data-i="${i}" aria-label="Ponto de partida"`)}<input id="f${i}" data-e="folgas" data-i="${i}" value="${esc(p.folgas)}" autocomplete="off" aria-label="Folgas"><input type="checkbox" id="a${i}" data-e="ativo" data-i="${i}" ${p.ativo === false ? '' : 'checked'} aria-label="Participa"></fieldset>`).join('')}
   <div class="acoes"><button data-a="novo">Adicionar integrante</button></div>
   <div class="barra">${btn('salvarpessoas', 'Salvar', {}, 'p')}<button data-a="cancelar">Cancelar</button>${ui.msg ? msg() : ''}</div>`;
 }
 function textoZap() {
   const n = id => R.pessoa(E, id).nome, s = `Carona, semana de ${data(0)}`, p = R.pendentes(E), u = l => lista([...new Set(l.map(x => n(x.id)))]);
   const falta = R.ativos(E).filter(x => !E.semana.respostas[x.id]).map(x => x.nome);
-  return { preenchimento: `${s}: preenchimento aberto.\nMarquem os dias em que vão e podem dirigir.` + (falta.length ? `\nFaltam: ${lista(falta)}.` : '\nTodos já preencheram.'),
-    sugestao: '', pilotos: `${s}: carros publicados.\nPilotos, confirmem seus dias no app.` + (p.pilotos.length ? `\nFaltam: ${u(p.pilotos)}.` : ''),
-    caronas: `${s}: pilotos confirmados.\nCaronas, confiram dia e carro no app.` + (p.caronas.length ? `\nFaltam: ${u(p.caronas)}.` : ''),
-    andamento: `${s}: tudo confirmado.\n` + E.semana.dias.map((x, d) => x.carros.length ? `\n${R.DIAS[d]}: ` + x.carros.map(c => `${n(c.piloto)} leva ${lista(c.caronas.map(y => n(y.id))) || 'ninguém'}`).join('; ') + '.' : '').join(''),
-    encerrada: E.semana.primeira ? '' : `${s}: encerrada. Os saldos de folgas já estão no app.` }[etapa()];
+  return { preenchimento: `${s}: preenchimento aberto.\nMarquem os dias em que vão, em quais podem dirigir e o destino, se não for ${padrao()}.` + (falta.length ? `\nFaltam: ${lista(falta)}.` : '\nTodos já preencheram.'),
+    motoristas: `${s}: motoristas sugeridos.\n` + E.semana.dias.map((x, d) => x.carros.length ? `${R.DIAS[d]}: ${lista(x.carros.map(c => n(c.piloto)))}\n` : '').join('') + `Motoristas, confirmem seus dias no app ou peçam troca com outro motorista.` + (p.pilotos.length ? `\nFaltam: ${u(p.pilotos)}.` : ''),
+    passageiros: `${s}: motoristas confirmados.\nPassageiros, escolham seu carro em cada dia.` + (p.semCarro.length ? `\nFaltam: ${u(p.semCarro)}.` : ''),
+    fechamento: p.abertos.length ? `${s}: todos já escolheram.\nMotoristas, confiram os passageiros, indiquem o ponto de partida e fechem seu carro.\nFaltam: ${u(p.abertos)}.` : `${s}: todos os carros estão fechados.\nO responsável vai publicar a distribuição.`,
+    andamento: `*${s}*\n` + E.semana.dias.map((x, d) => x.carros.length ? `\n*${R.DIAS[d]}, ${data(d)}*\n` + x.carros.map(c => `• ${n(c.piloto)}${c.ponto ? ' (' + c.ponto + ')' : ''}${destino(c.piloto, d) === padrao() ? '' : ', para ' + destino(c.piloto, d)}: ${c.caronas.map(y => n(y.id) + (R.ehAvulso(E, y.id) ? ' (avulso)' : '')).join(', ') || 'sem passageiros'}`).join('\n') + '\n' : '').join(''),
+    encerrada: E.semana.primeira ? '' : `${s}: encerrada. Os saldos de folgas já estão no app.` }[etapa()].trim();
 }
-const textoDia = d => { const r = E.semana.dias[d].relatorio, n = id => R.pessoa(E, id).nome; return `Carona de ${R.DIAS[d].toLowerCase()}, ${data(d)}\n${r.pessoas} pessoas em ${r.carros} carro${r.carros > 1 ? 's' : ''}: ${rs(r.porPessoa)} por pessoa\n\n` + r.transferencias.map(t => `${n(t.de)} paga ${rs(t.valor)} a ${n(t.para)}${t.acerto ? ' (acerto entre pilotos)' : ''}`).join('\n'); };
-const copia = (id, t) => `<textarea id="${id}" readonly rows="${Math.min(12, t.split('\n').length + 2)}" aria-label="Texto para o WhatsApp">${esc(t)}</textarea><div class="acoes"><button data-a="copiar" data-t="${id}">Copiar para o WhatsApp</button></div>`;
+const temAvulso = r => Object.keys(r.avulsos || {}).length > 0;
+const textoDia = d => { const r = E.semana.dias[d].relatorio, n = id => R.pessoa(E, id).nome; return `Carona de ${R.DIAS[d].toLowerCase()}, ${data(d)}\n${r.pessoas} pessoas em ${r.carros} carro${r.carros > 1 ? 's' : ''}: ${rs(r.porPessoa)} por pessoa${temAvulso(r) ? ' (já com o abatimento dos avulsos)' : ''}\n\n` + r.transferencias.map(t => `${n(t.de)} paga ${rs(t.valor)} a ${n(t.para)}${t.acerto ? ' (acerto entre motoristas)' : (r.avulsos || {})[t.de] ? ' (avulso)' : ''}`).join('\n') + ((r.fora || []).length ? `\n\nFora do rateio: ${lista(r.fora.map(n))}` : ''); };
+const copia = (id, t) => `<textarea id="${id}" readonly rows="${Math.min(12, t.split('\n').length + 2)}" aria-label="Texto para o WhatsApp">${esc(t)}</textarea>`, copiar = id => `<button data-a="copiar" data-t="${id}">Copiar para o WhatsApp</button>`;
 
+const contaDia = r => (r.carros ? umaConta(r) : 'Nenhum carro no rateio') + ((r.fora || []).length ? `<br>Fora do rateio: ${lista(r.fora.map(nome))}` : '');
+const umaConta = r => { const a = Object.values(r.avulsos || {}), t = a.reduce((x, y) => x + y, 0), custo = `${r.carros} carro${r.carros > 1 ? 's' : ''} × ${rs(r.valor)}`; return a.length ? `(${custo} − ${rs(t)} de avulsos) ÷ ${r.pessoas - a.length} pessoas = <b>${rs(r.porPessoa)}</b> por pessoa` : `${custo} ÷ ${r.pessoas} pessoas = <b>${rs(r.porPessoa)}</b> por pessoa`; };
+/* O responsável confere os avulsos antes de fechar a semana e pode incluir aqui mesmo. */
+function avulsosSemana() {
+  const l = E.semana.avulsos.slice().sort((a, b) => a.d - b.d).map(x => { const dia = E.semana.dias[x.d], c = R.carroDe(dia, x.id); return `<div class="pag"><span>${curto(x.d)}: ${esc(x.nome)}${x.meia ? ' (meia viagem)' : ''} <small>${c ? 'com ' + nome(c.piloto) : 'sem carro'}</small></span>${dia.fechado ? '' : btn('tiraravulso', 'Tirar', { d: x.d, id: x.id }, 'mini')}</div>`; });
+  const vagas = E.semana.dias.flatMap((dia, d) => dia.fechado ? [] : dia.carros.filter(c => !cheio(c)).map(c => `<option value="${d}|${c.piloto}">${curto(d)}, com ${nome(c.piloto)} (${quinta(c) ? '5ª vaga' : E.config.maximo - noCarro(c) + ' livre' + (E.config.maximo - noCarro(c) > 1 ? 's' : '')})</option>`));
+  return `<div class="extra"><p><b>${l.length ? 'Avulsos da semana' : 'Nenhum avulso incluído nesta semana.'}</b></p>${l.join('')}${!vagas.length ? '' : ui.av !== 'resp' ? '<div class="acoes"><button data-a="abriravulso" data-v="resp">Incluir avulso</button></div>' : `<div class="acoes"><select id="avcarro" aria-label="Dia e carro"><option value="">Dia e carro</option>${vagas.join('')}</select></div><input id="avresp" maxlength="40" placeholder="Nome do avulso" aria-label="Nome do avulso"><label class="check"><input type="checkbox" id="amresp">Meia viagem (só ida ou só volta)</label><div class="acoes">${btn('avulsoresp', 'Incluir', {}, 'p')}<button data-a="abriravulso" data-v="resp">Cancelar</button></div>`}</div>`;
+}
 function telaPainel() {
-  if (!souResp() || ui.quem !== E.responsavel) return `<h2>Só o responsável vê esta tela</h2><p>Escolha "${nome(E.responsavel)} (responsável)" no alto da página.</p>`;
-  const et = etapa(), i = ETAPAS.findIndex(x => x[0] === et), p = R.pendentes(E), todos = R.ativos(E), falta = todos.filter(x => !E.semana.respostas[x.id]);
-  const nomes = l => lista([...new Set(l.map(x => nome(x.id)))]);
-  const semCarro = p.semCarro.length ? `<div class="aviso">Falta piloto em ${lista([...new Set(p.semCarro.map(x => R.DIAS[x.dia].toLowerCase()))])}. Escolha mais um na tela Carros.</div>` : '';
-  let c = '';
-  if (et === 'preenchimento') c = `<h2>${todos.length - falta.length} de ${todos.length} já preencheram</h2>${falta.length ? `<p>Faltam ${lista(falta.map(x => esc(x.nome)))}.</p>` : '<p>Tudo pronto para montar os carros.</p>'}<div class="acoes">${btn('gerar', falta.length ? 'Sugerir carros sem quem falta' : 'Sugerir carros', {}, 'p')}</div>`;
-  if (et === 'sugestao') c = `<h2>Confira os carros antes de publicar</h2>${semCarro}<p>Você pode trocar pilotos e mover caronas na tela Carros.</p><div class="acoes"><button data-a="aba" data-v="carros">Ver carros</button>${btn('publicar', 'Publicar para o grupo', {}, 'p')}${btn('voltar', 'Reabrir preenchimento')}</div>`;
-  if (et === 'pilotos') c = `<h2>${p.pilotos.length ? 'Aguardando os pilotos' : 'Pilotos confirmados'}</h2>${semCarro}<p>${p.pilotos.length ? 'Faltam ' + nomes(p.pilotos) + '.' : ''}</p>`;
-  if (et === 'caronas') c = `<h2>Aguardando confirmações</h2>${semCarro}<p>${p.pilotos.length ? 'Pilotos: ' + nomes(p.pilotos) + '. ' : ''}${p.caronas.length ? 'Caronas: ' + nomes(p.caronas) + '.' : ''}</p><div class="acoes">${btn('forcar', 'Prazo acabou, seguir com a semana')}</div>`;
+  if (!souResp() || ui.quem !== E.responsavel) return `<h2>Só o responsável vê esta tela</h2><p>Escolha ${nome(E.responsavel)} no alto da página.</p>`;
+  const et = etapa(), p = R.pendentes(E), todos = R.ativos(E), falta = todos.filter(x => !E.semana.respostas[x.id]);
+  const comDias = l => lista([...new Set(l.map(x => x.id))].map(i => `${nome(i)} (${l.filter(x => x.id === i).map(x => R.DIAS[x.dia].slice(0, 3).toLowerCase()).join(', ')})`));
+  const semCarro = p.semCarro.length && !R.emMontagem(E) ? `<div class="aviso">Há pessoas sem carro em ${lista([...new Set(p.semCarro.map(x => R.DIAS[x.dia].toLowerCase()))])}. Veja na tela Carros.</div>` : '';
+  let c = p.mudancas.length ? `<h2>Mudanças para aprovar</h2>${p.mudancas.map(m => `<div class="aviso">${frase(m)}.<div class="acoes">${btn('aprovarmudanca', 'Aprovar', { n: m.n }, 'p')}${btn('negarmudanca', 'Não aprovar', { n: m.n })}</div></div>`).join('')}` : '';
+  if (et === 'preenchimento') c += `<h2>${todos.length - falta.length} de ${todos.length} já preencheram</h2>${falta.length ? `<p>Faltam ${lista(falta.map(x => esc(x.nome)))}.</p>` : '<p>Tudo pronto para escolher os motoristas.</p>'}<div class="acoes">${btn('gerar', falta.length ? 'Sugerir motoristas sem quem falta' : 'Sugerir motoristas', {}, 'p')}</div>`;
+  if (R.emMontagem(E)) {
+    const pronto = et === 'fechamento' && !p.abertos.length && !p.semCarro.length, item = (t, l) => l.length ? `<p><b>${t}:</b> ${comDias(l)}.</p>` : '';
+    const falta = p.falta.length ? `<div class="aviso"><b>Falta motorista</b> em ${lista(p.falta.map(d => R.DIAS[d].toLowerCase()))}. Escolha na tela Carros.</div>` : '';
+    const prox = { motoristas: 'Seguir para os passageiros', passageiros: 'Distribuir quem falta e seguir', fechamento: 'Fechar a semana como está' }[et];
+    c += `<h2>${pronto ? 'Todos os carros estão fechados' : { motoristas: 'Aguardando os motoristas', passageiros: 'Aguardando os passageiros', fechamento: 'Aguardando os motoristas fecharem os carros' }[et]}</h2>${falta}
+    ${et === 'fechamento' ? item('Faltam fechar', p.abertos) : item('Faltam confirmar', p.pilotos)}${et === 'motoristas' ? '' : item('Ainda sem carro', p.semCarro)}${p.trocas.map(t => `<p>${nome(t.de)} (${R.DIAS[t.d].toLowerCase()}) pediu troca com ${nome(t.para)} (${R.DIAS[t.dp].toLowerCase()}).</p>`).join('')}
+    ${et === 'fechamento' || E.semana.avulsos.length ? avulsosSemana() : ''}<div class="acoes">${pronto ? btn('publicar', 'Fechar a semana e publicar', {}, 'p') : btn('seguir', ui.confirma === 'seguir' ? 'Confirmar: ' + prox.toLowerCase() : prox)}${et === 'motoristas' && !E.semana.dias.some(x => x.carros.some(y => y.confirmado)) ? btn('voltar', 'Reabrir preenchimento') : ''}</div>${pronto ? '' : '<p class="sub">O app segue sozinho quando todos respondem.</p>'}`;
+  }
+  if (['fechamento', 'andamento', 'encerrada'].includes(et) && !E.semana.primeira) c += `${et === 'andamento' ? `<div class="linha">${det('avs', 'Avulsos da semana', avulsosSemana())}</div>` : ''}<div class="acoes">${btn('print', 'Abrir painel para o print', {}, et === 'andamento' ? 'p' : '')}</div>`;
   if (et === 'andamento' || et === 'encerrada') {
-    c = `<h2>${et === 'encerrada' ? (E.semana.primeira ? 'Abra a primeira semana' : 'Semana encerrada, folgas atualizadas') : 'Feche cada dia depois da viagem'}</h2>${semCarro}` + E.semana.dias.map((dia, d) => {
+    c += `<h2>${et === 'encerrada' ? (E.semana.primeira ? 'Abra a primeira semana' : 'Semana encerrada, folgas atualizadas') : 'Feche cada dia depois da viagem'}</h2>${semCarro}` + E.semana.dias.map((dia, d) => {
       if (!dia.carros.length && !dia.semCarro.length) return '';
-      const cab = `<h3>${R.DIAS[d]} <small>${data(d)}</small></h3>`;
-      if (dia.fechado) { const r = dia.relatorio; return `<div class="linha">${cab}<p>${r.carros} carro${r.carros > 1 ? 's' : ''} × ${rs(r.valor)} ÷ ${r.pessoas} pessoas = <b>${rs(r.porPessoa)}</b> por pessoa</p>${r.transferencias.map(pagamento).join('')}<details><summary>Texto para o WhatsApp</summary>${copia('dia' + d, textoDia(d))}</details>${et === 'andamento' ? `<div class="acoes">${btn('reabrir', 'Reabrir dia', { d })}</div>` : ''}</div>`; }
-      const f = ui.faltaram[d] || [];
-      return `<div class="linha">${cab}<p class="sub">Desmarque quem não foi. Se um piloto faltou, troque em Carros.</p>${dia.carros.map(x => `<p style="margin:8px 0 0"><b>Carro de ${nome(x.piloto)}</b></p>${x.caronas.map(y => `<label class="check"><input type="checkbox" data-s="foi" data-d="${d}" data-id="${y.id}" ${f.includes(y.id) ? '' : 'checked'}>${nome(y.id)}</label>`).join('')}`).join('')}<div class="acoes">${btn('fechar', 'Fechar ' + R.DIAS[d].toLowerCase(), { d }, 'p')}</div></div>`;
+      const tit = x => `${curto(d)} ${data(d)}${x}`;
+      if (dia.fechado) { const r = dia.relatorio; return `<div class="linha">${det('fd' + d, tit(', fechado'), `<p>${contaDia(r)}</p>${r.transferencias.map(pagamento).join('')}<div class="acoes">${copiar('dia' + d)}${et === 'andamento' ? btn('reabrir', 'Reabrir dia', { d }) : ''}</div><div hidden>${copia('dia' + d, textoDia(d))}</div>`)}</div>`; }
+      const f = ui.faltaram[d] || [], todosC = dia.carros.flatMap(x => x.caronas);
+      return `<div class="linha">${det('fd' + d, tit(`, ${dia.carros.length} carro${dia.carros.length === 1 ? '' : 's'}`), `${todosC.length ? `<p class="sub">Toque em quem não foi. Se um motorista faltou, troque em Carros.</p><div class="chips">${todosC.map(y => `<button data-a="faltou" data-d="${d}" data-id="${y.id}" aria-pressed="${f.includes(y.id)}">${nome(y.id)}</button>`).join('')}</div>` : ''}${dia.carros.filter(x => !x.caronas.length).map(x => checkRateio(x, d)).join('')}<div class="acoes">${btn('fechar', 'Fechar ' + R.DIAS[d].toLowerCase(), { d }, 'p')}</div>`, d === E.semana.dias.findIndex(x => !x.fechado && x.carros.length))}</div>`;
     }).join('') + (et === 'andamento' && !R.diasAbertos(E) ? `<div class="acoes">${btn('encerrar', 'Encerrar semana e somar folgas', {}, 'p')}</div>` : '') + (et === 'encerrada' ? `<label for="inicio">Semana que começa na segunda-feira<select id="inicio">${segundas().map(x => `<option value="${x}">${dm(dt(x))}</option>`).join('')}</select></label><div class="acoes">${btn('nova', 'Abrir esta semana', {}, 'p')}</div>` : '');
   }
   const z = textoZap();
-  return `<ol class="passos">${ETAPAS.map((x, k) => `<li class="${k < i ? 'f' : k === i ? 'a' : ''}">${x[1]}</li>`).join('')}</ol>${ui.msg ? `<p>${msg()}</p>` : ''}${c}
-  ${z ? `<h2>Aviso para o grupo</h2>${copia('zap', z)}` : ''}
-  ${GOOGLE ? telaAcessos() : ''}
-  <h2>Configurações</h2><div class="carros"><label for="valor">Valor da viagem, em reais<input id="valor" inputmode="decimal" value="${(E.config.valor / 100).toFixed(2).replace('.', ',')}"></label><label for="maximo">Pessoas por carro<select id="maximo">${[2, 3, 4, 5].map(n => `<option ${n === E.config.maximo ? 'selected' : ''}>${n}</option>`).join('')}</select></label><label for="resp">Responsável<select id="resp">${todos.map(p => `<option value="${p.id}" ${p.id === E.responsavel ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></label><label for="pontos">Pontos de partida, um por linha<textarea id="pontos" rows="${E.config.pontos.length + 1}">${esc(E.config.pontos.join('\n'))}</textarea></label></div><p class="sub">Dias já fechados não mudam.</p><div class="acoes">${btn('config', 'Salvar configurações')}<button data-a="integrantes">Ajustar folgas e integrantes</button></div>
-  ${GOOGLE ? '' : `<div class="teste"><h3>Atalhos só desta versão de teste</h3><p class="sub">Servem para você não precisar agir por todos. Os dias de exemplo são inventados.</p><div class="acoes">
-  ${et === 'preenchimento' && falta.length ? btn('completar', 'Preencher com dias de exemplo') : ''}${et === 'pilotos' && p.pilotos.length ? btn('todosp', 'Confirmar por todos os pilotos') : ''}${et === 'caronas' && (p.caronas.length || p.pilotos.length) ? btn('todosc', 'Confirmar por todos') : ''}
-  <button data-a="recomecar">${ui.apagar ? 'Confirmar: apagar a semana de teste' : 'Recomeçar o teste'}</button></div><p class="sub">Recomeçar apaga a semana e volta as folgas para as do print. Nomes, pontos e configurações ficam.</p><label class="check"><input type="checkbox" id="falha" ${falha ? 'checked' : ''}>Simular internet fora do ar</label></div>`}`;
+  const passo = { preenchimento: 0, motoristas: 1, passageiros: 2, fechamento: p.abertos.length || p.semCarro.length ? 3 : 4, andamento: 5, encerrada: 6 }[et];
+  const nomes = ['Preencher', 'Motoristas confirmam', 'Passageiros escolhem', 'Motoristas fecham os carros', 'Fechar a semana', 'Fechar os dias'], reais = v => (v / 100).toFixed(2).replace('.', ',');
+  const fim = E.semana.primeira || et === 'encerrada';
+  return `<div class="passos" aria-hidden="true">${nomes.map((x, k) => `<i class="${k < passo ? 'f' : k === passo ? 'a' : ''}"></i>`).join('')}</div>${fim ? '' : `<small>Etapa ${passo + 1} de 6: ${nomes[passo]}</small>`}${ui.msg ? `<p>${msg()}</p>` : ''}${GOOGLE ? pedidosAcesso() : ''}${c}
+  ${GOOGLE ? '' : `<div class="teste"><small>Atalhos só desta versão de teste</small><div class="acoes">${et === 'preenchimento' && falta.length ? btn('completar', 'Preencher com dias de exemplo') : ''}${et === 'preenchimento' ? btn('planilha', 'Usar a planilha de 04/01') : ''}${R.emMontagem(E) ? btn('outros', 'Os outros respondem') : ''}<button data-a="recomecar">${ui.apagar ? 'Confirmar: apagar a semana de teste' : 'Recomeçar'}</button></div></div>`}
+  ${z ? `<div class="linha"><div class="acoes" style="align-items:center"><b style="flex:1">${et === 'andamento' ? 'Distribuição' : 'Aviso para o grupo'}</b>${copiar('zap')}</div>${det('zap', 'Ver o texto', copia('zap', z))}</div>` : ''}
+  ${GOOGLE ? `<div class="linha">${det('acessos', 'Acesso ao app', telaAcessos())}</div>` : ''}
+  <div class="linha">${det('conf', 'Configurações', `<div class="carros"><label for="valor">Valor da viagem, em reais<input id="valor" inputmode="decimal" value="${reais(E.config.valor)}"></label><label for="avulso">Avulso ida e volta, em reais<input id="avulso" inputmode="decimal" value="${reais(E.config.avulso)}"></label><label for="avulsoMeia">Avulso meia viagem, em reais<input id="avulsoMeia" inputmode="decimal" value="${reais(E.config.avulsoMeia)}"></label><label for="foraConta">Dia fora do rateio<select id="foraConta"><option value="">Não soma nem abate folga</option><option value="1" ${E.config.foraConta ? 'selected' : ''}>Conta como dia dirigido</option></select></label><label for="maximo">Pessoas por carro<select id="maximo">${[2, 3, 4, 5].map(n => `<option ${n === E.config.maximo ? 'selected' : ''}>${n}</option>`).join('')}</select></label><label for="resp">Responsável<select id="resp">${todos.map(p => `<option value="${p.id}" ${p.id === E.responsavel ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></label><label for="pontos">Pontos de partida, um por linha<textarea id="pontos" rows="${E.config.pontos.length + 1}">${esc(E.config.pontos.join('\n'))}</textarea></label><label for="destinos">Destinos, um por linha. O primeiro é o padrão<textarea id="destinos" rows="${E.config.destinos.length + 1}">${esc(E.config.destinos.join('\n'))}</textarea></label></div><p class="sub">Dias já fechados não mudam.</p>${GOOGLE ? '' : `<label class="check"><input type="checkbox" id="falha" ${falha ? 'checked' : ''}>Simular internet fora do ar</label>`}<div class="acoes">${btn('config', 'Salvar configurações', {}, 'p')}</div>`)}</div>
+  <div class="linha acoes">${btn('testar', 'Ver como integrante')}<button data-a="integrantes">Folgas e integrantes</button></div>`;
 }
+const pedidosAcesso = () => { const pend = R.ativos(E).filter(p => (E.acessos || {})[p.id] === 'pendente'); return pend.length ? `<div class="aviso"><b>Pedidos de acesso.</b> Confirme com a pessoa pelo WhatsApp antes de aprovar.${pend.map(p => `<div class="acoes" style="align-items:center"><b style="flex:1">${esc(p.nome)}</b>${btn('aprovar', 'Aprovar', { id: p.id }, 'p')}${btn('recusar', 'Recusar', { id: p.id })}</div>`).join('')}</div>` : ''; };
 function telaAcessos() {
-  const st = E.acessos || {}, pend = R.ativos(E).filter(p => st[p.id] === 'pendente'), ok = R.ativos(E).filter(p => st[p.id] === 'ok' && p.id !== eu), sem = R.ativos(E).filter(p => !st[p.id]);
-  return `<h2>Acesso ao app</h2>${pend.length ? `<div class="aviso"><b>Pedidos de acesso.</b> Confirme com a pessoa pelo WhatsApp antes de aprovar.${pend.map(p => `<div class="acoes" style="align-items:center"><b>${esc(p.nome)}</b>${btn('aprovar', 'Aprovar', { id: p.id }, 'p')}${btn('recusar', 'Recusar', { id: p.id })}</div>`).join('')}</div>` : '<p class="sub">Nenhum pedido de acesso pendente.</p>'}
-  ${sem.length ? `<p>Ainda não criaram PIN: ${lista(sem.map(p => esc(p.nome)))}.</p>` : ''}
-  ${ok.length ? `<details><summary>Alguém esqueceu o PIN?</summary><p class="sub">Zerar o PIN tira o acesso. A pessoa cria outro, e você aprova de novo.</p><div class="acoes">${ok.map(p => btn('zerarpin', 'Zerar PIN de ' + esc(p.nome), { id: p.id })).join('')}</div></details>` : ''}`;
+  const st = E.acessos || {}, ok = R.ativos(E).filter(p => st[p.id] === 'ok' && p.id !== eu), sem = R.ativos(E).filter(p => !st[p.id]);
+  return `  ${sem.length ? `<p>Ainda não criaram PIN: ${lista(sem.map(p => esc(p.nome)))}.</p>` : ''}
+  ${ok.length ? `<p class="sub"><b>Alguém esqueceu o PIN?</b> Zerar o PIN tira o acesso. A pessoa cria outro, e você aprova de novo.</p><div class="acoes">${ok.map(p => btn('zerarpin', 'Zerar PIN de ' + esc(p.nome), { id: p.id }, 'mini')).join('')}</div>` : ''}`;
 }
 function telaEntrada() {
   const novo = ui.entrada === 'primeiro';
   if (token && !eu) return '<h2>Abrindo…</h2>';
   if (ui.entrada === 'pedido') return `<h2>Pedido enviado</h2><p>Avise o responsável no WhatsApp. Depois que ele aprovar, entre com seu nome e PIN.</p><div class="acoes"><button class="p" data-a="entrada" data-v="entrar">Ir para a entrada</button></div>`;
-  return `<form id="entrada" style="max-width:380px"><h2>${novo ? 'Primeiro acesso' : 'Entrar'}</h2>${novo ? '<p>Escreva seu nome como aparece na planilha do grupo e crie um PIN de 6 números.</p>' : ''}
+  return `<form id="entrada" style="max-width:380px"><h2>${novo ? 'Primeiro acesso' : 'Entrar'}</h2><p class="sub">App particular do grupo de carona. Não é do banco e não pede dados bancários.</p>${novo ? '<p>Escreva seu nome como aparece na planilha do grupo e crie um PIN de 6 números.</p>' : ''}
   <p><label for="unome">Nome</label><input id="unome" autocomplete="username" maxlength="40" required></p>
   <p><label for="upin">PIN de 6 números</label><input id="upin" type="password" inputmode="numeric" maxlength="6" autocomplete="${novo ? 'new' : 'current'}-password" required></p>
   ${novo ? '<p><label for="upin2">Repita o PIN</label><input id="upin2" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password" required></p>' : ''}
   <p id="uerro" role="status" class="${ui.msg ? ui.msg[0] : ''}">${ui.msg ? esc(ui.msg[1]) : ''}</p>
   <div class="acoes"><button class="p" type="submit">${novo ? 'Pedir acesso' : 'Entrar'}</button><button type="button" data-a="entrada" data-v="${novo ? 'entrar' : 'primeiro'}">${novo ? 'Já tenho PIN' : 'Primeiro acesso'}</button></div></form>`;
 }
-const telaPin = () => `<details style="margin-top:32px"><summary>Trocar meu PIN</summary><p><label for="pinA">PIN atual</label><input id="pinA" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></p><p><label for="pinN">PIN novo</label><input id="pinN" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></p>${btn('trocarpin', 'Trocar PIN')}</details>`;
+const telaPin = () => `<details><summary>Trocar meu PIN</summary><p><label for="pinA">PIN atual</label><input id="pinA" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></p><p><label for="pinN">PIN novo</label><input id="pinN" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></p>${btn('trocarpin', 'Trocar PIN')}</details>`;
+
+/* ---------- acesso de teste do responsável: cópia local, nada vai para o servidor ---------- */
+/* Os outros fazem a parte deles na etapa atual. Com "deixa", alguns passageiros ainda não escolheram. */
+function outros(e, fora, deixa) {
+  const et = e.semana.etapa, tenta = f => { try { f(); } catch {} };
+  R.pendentes(e).mudancas.forEach(m => { try { R.decidir(e, m.n, true); } catch { tenta(() => R.decidir(e, m.n, false)); } });
+  if (et === 'motoristas') {
+    R.pendentes(e).trocas.filter(t => t.para !== fora).forEach(t => tenta(() => R.responderTroca(e, t.para, t.n, true)));
+    R.pendentes(e).pilotos.filter(x => x.id !== fora).forEach(x => tenta(() => R.confirmarPiloto(e, x.id, x.dia)));
+  } else if (et === 'passageiros') {
+    R.pendentes(e).semCarro.filter((x, i) => x.id !== fora && !(deixa && i % 4 === 3)).forEach(x => {
+      const c = e.semana.dias[x.dia].carros.filter(c => !c.fora && c.caronas.length + 1 < e.config.maximo).sort((a, b) => a.caronas.length - b.caronas.length).find(c => R.destino(e, c.piloto, x.dia) === R.destino(e, x.id, x.dia));
+      if (c) tenta(() => R.mudar(e, { tipo: 'trocar', d: x.dia, id: x.id, para: c.piloto }, false));
+    });
+  } else if (et === 'fechamento') R.pendentes(e).abertos.filter(x => x.id !== fora).forEach(x => tenta(() => R.fecharCarro(e, x.id, x.dia, R.carroDo(e.semana.dias[x.dia], x.id).ponto || e.config.pontos[0])));
+}
+function cenario(base, et, papel) {
+  const e = structuredClone(base), mot = papel === 'motorista', meus = mot ? '0123' : '013'; delete e.acessos;
+  e.pessoas = [...R.ativos(e), { id: 'teste', nome: 'Você (teste)', ponto: e.config.pontos[0], folgas: mot ? Math.max(...e.pessoas.map(p => p.folgas)) + 1 : 5, ativo: true }];
+  const resp = e.semana.etapa === 'preenchimento' ? e.semana.respostas : {};
+  e.semana = R.novaSemana(e.semana.etapa === 'encerrada' ? segundas()[0] : e.semana.inicio);
+  e.pessoas.forEach((p, i) => { if (p.id !== 'teste') R.salvarResposta(e, p.id, resp[p.id] || respostaExemplo(i)); });
+  if (et === 'preenchimento') return e;
+  R.salvarResposta(e, 'teste', { modelo: 'rodizio', quer: mot ? 2 : 0, dias: R.DIAS.map((_, d) => ({ vai: meus.includes(d), dirige: mot })) });
+  R.sugerir(e);
+  e.semana.dias.forEach((dia, d) => R.porDestino(e, d).forEach(g => { for (let n = Math.ceil(g.ids.length / e.config.maximo) - g.carros.length; n > 0; n--) { const l = g.ids.filter(x => x !== 'teste' && !R.carroDo(dia, x)), i = l.find(x => !R.resposta(e, x, d).avulso) || l[0]; if (i) R.definirPiloto(e, d, i); } }));
+  if (et === 'motoristas') {
+    if (mot) { const t = e.semana.dias.flatMap((dia, d) => dia.carros.filter(c => c.piloto !== 'teste').flatMap(c => R.opcoesDeTroca(e, c.piloto, d).filter(o => o.para === 'teste').map(o => [c.piloto, d, o.para, o.dp])))[0]; if (t) R.pedirTroca(e, ...t); }
+    return e;
+  }
+  R.seguir(e);
+  if (et === 'passageiros') { outros(e, 'teste', true); return e; }
+  while (e.semana.etapa === 'passageiros') { outros(e, 'teste'); if (e.semana.etapa === 'passageiros') R.seguir(e); }
+  if (et === 'fechamento') return e;
+  e.semana.dias.forEach(dia => dia.carros.forEach(c => { c.ponto = c.ponto || e.config.pontos[0]; }));
+  R.seguir(e);
+  if (et === 'encerrada') { e.semana.dias.forEach((x, d) => { if (x.carros.length) R.fecharDia(e, d); }); R.encerrarSemana(e); }
+  return e;
+}
+function abrirTeste(et, papel) {
+  if (!sim) sim = { E, eu, ui };
+  E = cenario(sim.E, et, papel); eu = 'teste';
+  sim.et = et; sim.papel = papel;
+  ui = { ...UI(), quem: 'teste', aba: 'semana' }; desenhar(); scrollTo(0, 0);
+}
+function faixaTeste() {
+  const op = (l, v) => l.map(([k, n]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${n}</option>`).join('');
+  return `<div><b>Acesso de teste.</b> Nada aqui é salvo.<div class="acoes"><select data-s="simet" aria-label="Etapa">${op(ETAPAS.map((x, i) => [x[0], `${i + 1}. ${x[1]}`]), sim.et)}</select><select data-s="simpapel" aria-label="Papel">${op([['motorista', 'Sou motorista'], ['passageiro', 'Sou passageiro']], sim.papel)}</select></div>
+  <div class="acoes">${R.emMontagem(E) ? '<button data-a="outros">Os outros respondem</button>' : ''}<button data-a="sairteste">Sair do teste</button></div></div>`;
+}
 
 const TELAS = { semana: ['Semana', () => etapa() === 'preenchimento' ? telaPreencher() : telaMeusDias()], carros: ['Carros', telaCarros], folgas: ['Folgas', telaFolgas], painel: ['Painel', telaPainel] };
 function desenhar() {
   sujo = false;
   const foco = document.activeElement, sel = foco && foco.dataset && foco.dataset.a ? [foco.dataset.a, foco.dataset.d] : null;
-  document.querySelector('.topo label').hidden = GOOGLE && !(eu && souResp());
+  $('sim').hidden = !sim; $('sim').innerHTML = sim ? faixaTeste() : '';
+  document.querySelector('header').hidden = !!ui.print;
+  document.querySelector('.topo label').hidden = !!sim || (GOOGLE && !(eu && souResp()));
   if (!E) { $('sub').textContent = 'Acesso do grupo'; $('abas').innerHTML = ''; $('tela').innerHTML = telaEntrada(); return; }
-  $('rotulo').textContent = GOOGLE ? 'Ver e preencher por' : 'Usar o app como';
-  $('sub').innerHTML = (E.semana.primeira ? 'Nenhuma semana aberta' : `${data(0)} a ${data(4)}`) + (GOOGLE ? ` · ${nome(eu)} <button data-a="sair" class="sair">Sair</button>` : ' · versão de teste');
-  $('quem').innerHTML = R.ativos(E).map(p => `<option value="${p.id}" ${p.id === ui.quem ? 'selected' : ''}>${esc(p.nome)}${p.id === E.responsavel ? ' (responsável)' : ''}</option>`).join('');
+  if (ui.print) { $('tela').innerHTML = telaPrint(); return; }
+  
+  $('sub').innerHTML = (E.semana.primeira ? 'Nenhuma semana aberta' : `${data(0)} a ${data(4)}`) + (sim ? ' · teste' : GOOGLE ? `${souResp() ? '' : ' · ' + nome(eu)} <button data-a="sair" class="sair">Sair</button>` : ' · versão de teste');
+  $('quem').innerHTML = R.ativos(E).map(p => `<option value="${p.id}" ${p.id === ui.quem ? 'selected' : ''}>${esc(p.nome)}</option>`).join('');
   $('abas').innerHTML = Object.entries(TELAS).filter(([k]) => k !== 'painel' || (souResp() && ui.quem === E.responsavel)).map(([k, t]) => `<button data-a="aba" data-v="${k}" ${k === ui.aba ? 'aria-current="page"' : ''}>${t[0]}</button>`).join('');
-  $('tela').innerHTML = (GOOGLE && ui.quem !== eu ? `<div class="aviso">Você está preenchendo por <b>${nome(ui.quem)}</b>.</div>` : '') + TELAS[ui.aba][1]() + (GOOGLE && ui.aba === 'semana' && ui.quem === eu ? telaPin() : '');
+  $('tela').innerHTML = (GOOGLE && !sim && ui.quem !== eu ? `<div class="aviso">Você está preenchendo por <b>${nome(ui.quem)}</b>.</div>` : '') + TELAS[ui.aba][1]() + (GOOGLE && !sim && ui.aba === 'semana' && ui.quem === eu ? telaPin() : '');
   if (sel) { const b = [...document.querySelectorAll(`[data-a="${sel[0]}"]`)].find(x => x.dataset.d === sel[1]); if (b) b.focus({ preventScroll: true }); }
 }
 
@@ -852,23 +1265,45 @@ const A = {
   novo() { ui.edita.push({ nome: '', ponto: '', folgas: 0, ativo: true }); desenhar(); $('n' + (ui.edita.length - 1)).focus(); },
   cancelar() { ui.edita = null; ui.msg = null; desenhar(); scrollTo(0, 0); },
   async salvarpessoas() { const l = structuredClone(ui.edita); if (await agir('pessoas', { lista: l })) { ui.edita = null; desenhar(); scrollTo(0, 0); } },
-  aba(x) { ui.aba = x.v; ui.msg = null; ui.apagar = false; desenhar(); scrollTo(0, 0); atualizar(); },
-  vai(x) { editar(r => { const y = r.dias[x.d]; y.vai = !y.vai; if (!y.vai) y.dirige = false; }); },
+  abrirdia(x) { ui.mais = ui.mais === x.d ? null : x.d; ui.av = null; ui.msg = null; desenhar(); },
+  abriravulso(x) { const k = x.v || x.d; if (/^\d$/.test(k) && $('pt' + k)) ui.pontos[k] = $('pt' + k).value; ui.msg = null; ui.av = ui.av === k ? null : k; desenhar(); if (ui.av === k) $(x.v ? 'avcarro' : 'av' + k).focus(); },
+  avulsoresp() { const [d, c] = $('avcarro').value.split('|'), n = $('avresp').value.trim(); if (!c || !n) { const el = $(c ? 'avresp' : 'avcarro'); el.focus(); el.style.borderColor = 'var(--erro)'; return; } agir('avulso', { d: +d, p: c, nome: n, meia: $('amresp').checked }, 'Avulso incluído'); },
+  faltou(x) { const f = new Set(ui.faltaram[x.d] || []); f.has(x.id) ? f.delete(x.id) : f.add(x.id); ui.faltaram[x.d] = [...f]; desenhar(); },
+  modelo(x) { editar(r => { r.modelo = x.v; const h = x.v === 'hibrido'; r.dias.forEach(y => { y.avulso = h && y.vai; if (h) y.dirige = false; }); if (h) r.quer = 0; }); },
+  planilha() { agir(porPlanilha, null, 'Planilha carregada'); },
+  aba(x) { ui.aba = x.v; ui.mais = ui.av = null; ui.msg = null; ui.confirma = null; ui.apagar = false; desenhar(); scrollTo(0, 0); atualizar(); },
+  vai(x) { editar(r => { const y = r.dias[x.d]; y.vai = !y.vai; y.avulso = y.vai && r.modelo === 'hibrido'; if (!y.vai) y.dirige = false; }); },
+  pagaavulso(x) { editar(r => { r.dias[x.d].avulso = !r.dias[x.d].avulso; }); },
   dirige(x) { editar(r => { r.dias[x.d].dirige = !r.dias[x.d].dirige; }); },
   mais() { editar(r => { r.quer++; }); }, menos() { editar(r => { r.quer--; }); },
-  async salvar() { const q = ui.quem, r = structuredClone(rascunho()); if (await agir('preencher', { dias: r.dias, quer: r.quer, ponto: r.ponto || '' })) { delete ui.rasc[q]; desenhar(); } },
+  async salvar() { const q = ui.quem, r = structuredClone(rascunho()); if (await agir('preencher', { modelo: r.modelo, dias: r.dias, quer: r.quer, ponto: r.ponto || '' })) { delete ui.rasc[q]; desenhar(); } },
   confirmar(x) { agir('confirmar', { d: x.d }, 'Confirmado'); },
-  validar(x) { agir('validar', { d: x.d, p: x.p }, 'Validado'); },
-  naodirijo(x) { agir('naodirijo', { d: x.d }, 'Dia refeito'); },
-  naovou(x) { agir('naovou', { d: x.d }); },
-  vou(x) { agir('vou', { d: x.d }); },
-  trocar(x) { agir('trocar', { d: x.d, p: x.p }, 'Carro trocado'); },
+  escolher(x) { const c = R.carroDo(E.semana.dias[x.d], x.p); agir('trocar', { d: x.d, p: x.p }, c && quinta(c) && !souResp() ? 'Pedido enviado ao responsável' : 'Carro escolhido'); },
+  aceitartroca(x) { agir('respondertroca', { n: +x.n, aceita: true }, 'Troca feita'); },
+  negartroca(x) { agir('respondertroca', { n: +x.n, aceita: false }, 'Respondido'); },
+  cancelartroca(x) { agir('cancelartroca', { n: +x.n }, 'Pedido cancelado'); },
+  tirarmeuavulso(x) { agir('tirarmeuavulso', { d: x.d, id: x.id }, 'Avulso retirado'); },
+  naodirijo(x) { agir('naodirijo', { d: x.d }, 'Enviado'); },
+  naovou(x) { agir('naovou', { d: x.d }, 'Enviado'); },
+  vou(x) { agir('vou', { d: x.d }, 'Enviado'); },
+  async fecharcarro(x) { const c = R.carroDo(E.semana.dias[x.d], ui.quem), pt = $('pt' + x.d).value; if (!pt) { ui.msg = ['erro', 'Escolha o ponto de partida antes de fechar o carro.']; desenhar(); $('pt' + x.d).focus(); return; } if (await agir('fecharcarro', { d: x.d, ponto: pt }, 'Carro fechado')) delete ui.pontos[x.d]; },
+  reabrircarro(x) { agir('reabrircarro', { d: x.d }, 'Carro reaberto'); },
+  avulso(x) { const nomeA = $('av' + x.d).value.trim(); if (!nomeA) { $('av' + x.d).focus(); $('av' + x.d).style.borderColor = 'var(--erro)'; return; } agir('avulso', { d: x.d, p: x.p, nome: nomeA, meia: $('am' + x.d).checked }, 'Enviado'); },
+  desistir(x) { agir('desistir', { n: +x.n }, 'Pedido cancelado'); },
+  aprovarmudanca(x) { agir('decidir', { n: +x.n, aceita: true }, 'Aprovado'); },
+  negarmudanca(x) { agir('decidir', { n: +x.n, aceita: false }, 'Respondido'); },
+  dispensar(x) { agir('dispensar', { d: x.d, id: x.id }, 'Carro retirado'); },
+  tiraravulso(x) { agir('tiraravulso', { d: x.d, id: x.id }, 'Avulso retirado'); },
+  print() { ui.print = true; desenhar(); scrollTo(0, 0); },
+  fecharprint() { ui.print = false; desenhar(); scrollTo(0, 0); },
+  testar(x) { abrirTeste(x.et || 'preenchimento', x.papel || 'motorista'); },
+  outros() { const q = ui.quem; agir(e => outros(e, sim ? 'teste' : q), null, 'Os outros responderam'); },
+  sairteste() { ({ E, eu, ui } = sim); sim = null; ui.msg = null; desenhar(); scrollTo(0, 0); atualizar(); },
   ajustar(x) { ui.ajustar = ui.ajustar === x.d ? null : x.d; ui.msg = null; desenhar(); },
-  refazer(x) { agir('refazer', { d: x.d }, 'Dia refeito'); },
-  async gerar() { if (await agir('gerar', {}, 'Carros sugeridos')) { ui.rasc = {}; A.aba({ v: 'carros' }); } },
-  publicar() { agir('publicar', {}, 'Publicado'); },
+  async gerar() { if (await agir('gerar', {}, 'Motoristas sugeridos')) { ui.rasc = {}; A.aba({ v: 'carros' }); } },
+  async publicar() { if (await agir('publicar', {}, 'Semana fechada')) A.print(); },
   voltar() { agir('voltar', {}, 'Preenchimento reaberto'); },
-  forcar() { agir('forcar', {}, 'Semana em andamento'); },
+  async seguir() { if (ui.confirma !== 'seguir') { ui.confirma = 'seguir'; desenhar(); return; } ui.confirma = null; const ult = etapa() === 'fechamento'; if (await agir('seguir', {}, ult ? 'Semana fechada' : 'Próxima etapa aberta') && ult) A.print(); },
   fechar(x) { agir('fechar', { d: x.d, faltaram: ui.faltaram[x.d] || [] }, 'Dia fechado'); },
   reabrir(x) { agir('reabrir', { d: x.d }, 'Dia reaberto'); },
   encerrar() { agir('encerrar', {}, 'Semana encerrada'); },
@@ -879,15 +1314,13 @@ const A = {
   zerarpin(x) { agir('zerarpin', { id: x.id }, 'PIN zerado'); },
   async trocarpin() { const atual = $('pinA').value, novo = $('pinN').value; if (await agir('trocarpin', { atual, novo }, 'PIN trocado')) scrollTo(0, 0); },
   async sair() { chamar({ acao: 'sair' }).catch(() => {}); sair(); desenhar(); },
-  config() { const v = Math.round(parseFloat($('valor').value.replace(/\./g, '').replace(',', '.')) * 100), m = +$('maximo').value, resp = $('resp').value, pts = $('pontos').value.split('\n'); if (!(v > 0)) { ui.msg = ['erro', 'Digite um valor válido para a viagem.']; desenhar(); return; } agir('config', { valor: v, maximo: m, responsavel: resp, pontos: pts }); },
+  config() { const real = i => Math.round(parseFloat($(i).value.replace(/\./g, '').replace(',', '.')) * 100), v = real('valor'), av = real('avulso'), am = real('avulsoMeia'), m = +$('maximo').value, resp = $('resp').value, pts = $('pontos').value.split('\n'); if (!(v > 0 && av > 0 && am > 0)) { ui.msg = ['erro', 'Digite valores válidos para a viagem e o avulso.']; desenhar(); return; } agir('config', { valor: v, avulso: av, avulsoMeia: am, maximo: m, responsavel: resp, pontos: pts, destinos: $('destinos').value.split('\n'), foraConta: !!$('foraConta').value }); },
   completar() { agir(e => R.ativos(e).forEach((p, i) => { if (!e.semana.respostas[p.id]) R.salvarResposta(e, p.id, respostaExemplo(i)); }), null, 'Preenchido'); },
-  todosp() { agir(e => R.pendentes(e).pilotos.forEach(x => R.confirmarPiloto(e, x.id, x.dia)), null, 'Confirmado'); },
-  todosc() { agir(e => { const p = R.pendentes(e); p.pilotos.forEach(x => R.confirmarPiloto(e, x.id, x.dia)); p.caronas.forEach(x => R.validarCarona(e, x.id, x.dia)); }, null, 'Confirmado'); },
   recomecar() { if (!ui.apagar) { ui.apagar = true; desenhar(); return; }
     falha = false; const n = exemplo(); n.config = E.config; n.responsavel = E.responsavel;
     n.pessoas = E.pessoas.map(p => ({ ...p, folgas: (PLANILHA.find(x => x.id === p.id) || p).folgas }));
-    E = n; banco.escrever(E); ui = { quem: E.responsavel, aba: 'painel', rasc: {}, edita: null, apagar: false, msg: ['ok', 'Teste recomeçado'], ajustar: null, faltaram: {}, ocupado: false }; desenhar(); scrollTo(0, 0); },
-  async copiar(x, b) { const t = $(x.t); try { await navigator.clipboard.writeText(t.value); b.textContent = 'Copiado'; } catch { t.focus(); t.select(); b.textContent = 'Texto selecionado, copie pelo menu'; } }
+    E = n; banco.escrever(E); ui = { ...UI(), quem: E.responsavel, msg: ['ok', 'Teste recomeçado'] }; desenhar(); scrollTo(0, 0); },
+  async copiar(x, b) { const t = $(x.t); try { await navigator.clipboard.writeText(t.value); b.textContent = 'Copiado'; } catch { const q = t.closest('[hidden]'), w = t.closest('details'); if (q) q.hidden = false; if (w) w.open = true; t.focus(); t.select(); b.textContent = 'Texto selecionado, copie pelo menu'; } }
 };
 document.addEventListener('click', ev => {
   const b = ev.target.closest('button[data-a]'); if (!b || b.disabled || ui.ocupado) return;
@@ -899,11 +1332,20 @@ document.addEventListener('change', ev => {
   else if (t.id === 'ponto') editar(r => { r.ponto = t.value; });
   else if (t.dataset.e) ui.edita[+t.dataset.i][t.dataset.e] = t.type === 'checkbox' ? t.checked : t.value;
   else if (t.id === 'falha') falha = t.checked;
-  else if (s === 'foi') { const f = new Set(ui.faltaram[d] || []); t.checked ? f.delete(t.dataset.id) : f.add(t.dataset.id); ui.faltaram[d] = [...f]; }
-  else if (s === 'piloto' && t.value) { const v = t.value, sai = t.dataset.sai; agir('piloto', { d, id: v, sai }, 'Piloto escolhido'); }
+  else if (s === 'dest') editar(r => { r.dias[d].destino = t.value; });
+  else if (s === 'mudadest') { const v = t.value; agir('destino', { d, destino: v }, 'Enviado'); }
+  else if (s === 'rateio') { const id = t.dataset.id, fora = !t.checked; id === ui.quem ? agir('fora', { d, fora }, 'Enviado') : agir('rateio', { d, id, fora }); }
+  else if (s === 'simet') abrirTeste(t.value, sim.papel);
+  else if (s === 'simpapel') abrirTeste(sim.et, t.value);
+  else if (s === 'piloto' && t.value) { const v = t.value, sai = t.dataset.sai; agir('piloto', { d, id: v, sai }, 'Motorista escolhido'); }
+  else if (/^pt\d$/.test(t.id)) ui.pontos[t.id[2]] = t.value;
+  else if (s === 'trocadia' && t.value) { const [pe, dp] = t.value.split('|'); agir('pedirtroca', { d, p: pe, dp: +dp }, 'Pedido enviado'); }
+  else if (s === 'trocar' && t.value) agir('trocar', { d, p: t.value }, 'Enviado');
+  else if (s === 'ponto' && t.value) { const v = t.value, id = t.dataset.id; agir('ponto', { d, id, ponto: v }, 'Ponto mudado'); }
   else if (s === 'mover' && t.value) { const v = t.value, id = t.dataset.id; agir('mover', { d, id, p: v }, 'Carro trocado'); }
 });
-document.addEventListener('input', ev => { const t = ev.target; if (t.matches('main input:not([type=checkbox]), main textarea, #resp, #maximo')) sujo = true; if (t.dataset.e && t.type !== 'checkbox' && ui.edita) ui.edita[+t.dataset.i][t.dataset.e] = t.value; });
+document.addEventListener('toggle', ev => { const k = ev.target.dataset && ev.target.dataset.det; if (k) ui.det[k] = ev.target.open; }, true);
+document.addEventListener('input', ev => { const t = ev.target; if (t.matches('main input:not([type=checkbox]), main textarea, #resp, #maximo, #foraConta')) sujo = true; if (t.dataset.e && t.type !== 'checkbox' && ui.edita) ui.edita[+t.dataset.i][t.dataset.e] = t.value; });
 document.addEventListener('submit', async ev => {
   ev.preventDefault();
   if (ev.target.id !== 'entrada' || ui.ocupado) return;
@@ -921,7 +1363,8 @@ document.addEventListener('submit', async ev => {
   } catch { diz('erro', 'Sem resposta. Confira a internet e tente de novo.'); }
   finally { ui.ocupado = false; b.disabled = false; }
 });
-function abrir(r) { E = r.estado; eu = r.eu; ui.quem = eu; ui.aba = eu === E.responsavel ? 'painel' : 'semana'; }
+const VERSAO = 5, ANTIGO = 'O app está sendo atualizado. Tente de novo em alguns minutos.';
+function abrir(r) { if (!(r.estado.api >= VERSAO)) { token = ''; eu = null; E = null; ui.msg = ['erro', ANTIGO]; return; } E = r.estado; eu = r.eu; ui.quem = eu; ui.aba = eu === E.responsavel ? 'painel' : 'semana'; }
 async function iniciarGoogle() {
   desenhar();
   if (token) {
